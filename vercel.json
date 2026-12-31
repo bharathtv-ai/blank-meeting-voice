@@ -1,0 +1,2 @@
+{"functions":{"api/speak.js":{"includeFiles":"public/{days/*,words,notes}.json","maxDuration":30}},
+ "headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]}

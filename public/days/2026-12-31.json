@@ -1,0 +1,767 @@
+{
+ "id": "delay",
+ "title": "Report a delay and ask for help",
+ "job": "Progress meeting",
+ "role": "You are Priya, test engineer",
+ "brief": "Testing is three days late, and nobody in this room knows it yet. Your team cannot connect to the client’s test environment by remote desktop, and one of the phones they lent you is dead. Tell the client, Kobayashi, and get her help. Your manager Tanaka is listening.",
+ "buzz": [
+  0.5,
+  1.45
+ ],
+ "people": [
+  {
+   "w": "K",
+   "name": "Kobayashi",
+   "job": "Client"
+  },
+  {
+   "w": "T",
+   "name": "Tanaka",
+   "job": "Your manager"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "じゃあ、今年最後の定例、始めましょうか。",
+     "en": "Well then, shall we start our last regular meeting of the year?",
+     "s": 2.35,
+     "e": 5.58,
+     "f": "じゃあ、{今年|ことし}{最後|さいご}の{定例|ていれい}、{始|はじ}めましょうか。"
+    },
+    {
+     "w": "T",
+     "ja": "はい、よろしくお願いします。まず、テストの進捗ですね。プリヤさん、お願いします。",
+     "en": "Yes, thank you. First, the progress of the testing. Priya-san, please.",
+     "s": 6.03,
+     "e": 12.15,
+     "f": "はい、よろしくお{願|ねが}いします。まず、テストの{進捗|しんちょく}ですね。プリヤさん、お{願|ねが}いします。"
+    }
+   ],
+   "ask": "Testing is three days late, and they do not know it yet. What do you say first?",
+   "opts": [
+    {
+     "ja": "申し訳ありません。テストが、予定より3日、遅れています。",
+     "ro": "Moushiwake arimasen. Tesuto ga, yotei yori mikka, okurete imasu",
+     "en": "I am sorry. Testing is three days behind schedule.",
+     "v": 2,
+     "note": "Bad news first, and with a number. The reason comes after it.",
+     "s": 13.5,
+     "e": 17.86,
+     "f": "{申|もう}し{訳|わけ}ありません。テストが、{予定|よてい}より{3日|みっか}、{遅|おく}れています。",
+     "g": [
+      [
+       "予定",
+       "plan"
+      ],
+      [
+       "申し訳",
+       "excuse, apology"
+      ]
+     ]
+    },
+    {
+     "ja": "テストは、少し、遅れています。",
+     "ro": "Tesuto wa, sukoshi, okurete imasu",
+     "en": "Testing is a little late.",
+     "v": 1,
+     "note": "Honest, but 少し makes her worry. Say the number: 3日.",
+     "s": 18.76,
+     "e": 20.5,
+     "f": "テストは、{少|すこ}し、{遅|おく}れています。",
+     "g": []
+    },
+    {
+     "ja": "はい、テストは、順調です。",
+     "ro": "Hai, tesuto wa, junchou desu",
+     "en": "Yes, testing is going well.",
+     "v": 0,
+     "note": "順調 means it is going well. She will find out soon, and then she will not trust your next report.",
+     "f": "はい、テストは、{順調|じゅんちょう}です。",
+     "g": []
+    },
+    {
+     "ja": "すみません、テストは、無理でした。",
+     "ro": "Sumimasen, tesuto wa, muri deshita",
+     "en": "Sorry, testing was impossible.",
+     "v": 0,
+     "note": "It sounds as if you gave up. You are late, but you are not finished.",
+     "f": "すみません、テストは、{無理|むり}でした。",
+     "g": [
+      [
+       "無理",
+       "impossible"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    21.4,
+    26.59
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "え、3日もですか。何か、ありましたか。",
+     "en": "Oh, three whole days? Did something happen?",
+     "s": 27.49,
+     "e": 29.7,
+     "f": "え、{3日|みっか}もですか。{何|なに}か、ありましたか。"
+    },
+    {
+     "w": "T",
+     "ja": "え、遅れてるんですか。",
+     "en": "Wait, we are late?",
+     "s": 30.15,
+     "e": 31.45,
+     "f": "え、{遅|おく}れてるんですか。"
+    }
+   ],
+   "ask": "Say since when, and what you cannot do. Do not say whose fault it is.",
+   "opts": [
+    {
+     "ja": "月曜日から、リモートデスクトップで、御社の検証環境に接続できていません。",
+     "ro": "Getsuyoubi kara, rimooto desukutoppu de, onsha no kenshou kankyou ni setsuzoku dekite imasen",
+     "en": "Since Monday, we have not been able to connect to your test environment by remote desktop.",
+     "v": 2,
+     "note": "Since when, how, where. できていません tells her that it is still like this today.",
+     "s": 32.8,
+     "e": 39.49,
+     "f": "{月曜日|げつようび}から、リモートデスクトップで、{御社|おんしゃ}の{検証環境|けんしょうかんきょう}に{接続|せつぞく}できていません。",
+     "g": [
+      [
+       "検証環境",
+       "test environment"
+      ]
+     ]
+    },
+    {
+     "ja": "リモートデスクトップが、つながらないんです。",
+     "ro": "Rimooto desukutoppu ga, tsunagaranai n desu",
+     "en": "Remote desktop does not connect.",
+     "v": 1,
+     "note": "Natural and clear. Add since when, and to what: 月曜日から、御社の検証環境に.",
+     "s": 40.39,
+     "e": 42.75,
+     "f": "リモートデスクトップが、つながらないんです。",
+     "g": []
+    },
+    {
+     "ja": "御社の検証環境が、悪いんです。",
+     "ro": "Onsha no kenshou kankyou ga, warui n desu",
+     "en": "Your test environment is bad.",
+     "v": 0,
+     "note": "This blames the client. Say what you cannot do, and find the reason together.",
+     "f": "{御社|おんしゃ}の{検証環境|けんしょうかんきょう}が、{悪|わる}いんです。",
+     "g": [
+      [
+       "検証環境",
+       "test environment"
+      ]
+     ]
+    },
+    {
+     "ja": "いえ、何も、ありませんでした。",
+     "ro": "Ie, nani mo, arimasen deshita",
+     "en": "No, nothing happened.",
+     "v": 0,
+     "note": "Here, 何か、ありましたか means: what went wrong? Now she is more worried than before.",
+     "f": "いえ、{何|なに}も、ありませんでした。",
+     "g": []
+    }
+   ],
+   "tip": [
+    43.65,
+    50.49
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "月曜日からですか。もう少し早く、教えてほしかったです。",
+     "en": "Since Monday? I wish you had told me a little earlier.",
+     "s": 51.39,
+     "e": 55.7,
+     "f": "{月曜日|げつようび}からですか。もう{少|すこ}し{早|はや}く、{教|おし}えてほしかったです。"
+    },
+    {
+     "w": "T",
+     "ja": "プリヤさん、それ、私も、初耳ですよ。",
+     "en": "Priya-san, this is news to me too.",
+     "s": 56.15,
+     "e": 59.05,
+     "f": "プリヤさん、それ、{私|わたし}も、{初耳|はつみみ}ですよ。"
+    }
+   ],
+   "ask": "They are right. You waited three days and told nobody.",
+   "opts": [
+    {
+     "ja": "申し訳ありません。次からは、その日のうちに、ご連絡します。",
+     "ro": "Moushiwake arimasen. Tsugi kara wa, sono hi no uchi ni, gorenraku shimasu",
+     "en": "I am sorry. From now on, I will contact you on the same day.",
+     "v": 2,
+     "note": "Sorry, and then what will change. その日のうちに means before that day is over.",
+     "s": 60.4,
+     "e": 65.64,
+     "f": "{申|もう}し{訳|わけ}ありません。{次|つぎ}からは、その{日|ひ}のうちに、ご{連絡|れんらく}します。",
+     "g": [
+      [
+       "連絡",
+       "contact"
+      ],
+      [
+       "申し訳",
+       "excuse, apology"
+      ]
+     ]
+    },
+    {
+     "ja": "すみません、次から、気をつけます。",
+     "ro": "Sumimasen, tsugi kara, ki wo tsukemasu",
+     "en": "Sorry, I will be careful next time.",
+     "v": 1,
+     "note": "Fine in your own team. A client wants to hear what you will do differently.",
+     "s": 66.54,
+     "e": 68.54,
+     "f": "すみません、{次|つぎ}から、{気|き}をつけます。",
+     "g": []
+    },
+    {
+     "ja": "でも、毎日、忙しかったので。",
+     "ro": "Demo, mainichi, isogashikatta node",
+     "en": "But I was busy every day.",
+     "v": 0,
+     "note": "でも is the start of an excuse. When someone says 教えてほしかった, say sorry first.",
+     "f": "でも、{毎日|まいにち}、{忙|いそが}しかったので。",
+     "g": [
+      [
+       "忙しかった",
+       "was busy"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、そうですね。",
+     "ro": "Hai, sou desu ne",
+     "en": "Yes, that is true.",
+     "v": 0,
+     "note": "You agree, but it sounds like somebody else’s mistake.",
+     "f": "はい、そうですね。",
+     "g": []
+    }
+   ],
+   "tip": [
+    69.44,
+    75.34
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "お願いしますね。それで、原因の切り分けは、できていますか。",
+     "en": "Please do. So, have you narrowed down the cause?",
+     "s": 76.24,
+     "e": 80.26,
+     "f": "お{願|ねが}いしますね。それで、{原因|げんいん}の{切|き}り{分|わ}けは、できていますか。"
+    }
+   ],
+   "ask": "切り分け is testing part by part until you find the broken one. Your VPN works. Remote desktop does not.",
+   "opts": [
+    {
+     "ja": "はい。VPNは、つながっています。リモートデスクトップだけ、認証エラーが出ています。",
+     "ro": "Hai. Bui-pii-enu wa, tsunagatte imasu. Rimooto desukutoppu dake, ninshou eraa ga dete imasu",
+     "en": "Yes. The VPN is connected. Only remote desktop gives an authentication error.",
+     "v": 2,
+     "note": "First what works, then what does not. だけ shows her exactly where to look.",
+     "s": 81.61,
+     "e": 87.98,
+     "f": "はい。VPNは、つながっています。リモートデスクトップだけ、{認証|にんしょう}エラーが{出|で}ています。",
+     "g": [
+      [
+       "エラー",
+       "error"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、VPNは、問題ありません。",
+     "ro": "Hai, bui-pii-enu wa, mondai arimasen",
+     "en": "Yes, there is no problem with the VPN.",
+     "v": 1,
+     "note": "That is one half. Now say which part does not work.",
+     "s": 88.88,
+     "e": 91.29,
+     "f": "はい、VPNは、{問題|もんだい}ありません。",
+     "g": []
+    },
+    {
+     "ja": "いえ、まだ、何も切っていません。",
+     "ro": "Ie, mada, nani mo kitte imasen",
+     "en": "No, I have not cut anything yet.",
+     "v": 0,
+     "note": "切る is to cut, but nobody needs scissors here. 切り分け is finding the part that is broken.",
+     "f": "いえ、まだ、{何|なに}も{切|き}っていません。",
+     "g": []
+    },
+    {
+     "ja": "原因は、そちらで、調べてください。",
+     "ro": "Gen’in wa, sochira de, shirabete kudasai",
+     "en": "Please look for the cause on your side.",
+     "v": 0,
+     "note": "She hears: not my job. Say what you checked first, and then ask for help.",
+     "f": "{原因|げんいん}は、そちらで、{調|しら}べてください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    92.19,
+    99.01
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "なるほど。アカウントの問題かもしれませんね。こちらで、何か確認しましょうか。",
+     "en": "I see. It may be a problem with the account. Shall we check something on our side?",
+     "s": 99.91,
+     "e": 105.46,
+     "f": "なるほど。アカウントの{問題|もんだい}かもしれませんね。こちらで、{何|なに}か{確認|かくにん}しましょうか。"
+    }
+   ],
+   "ask": "She offers to help. Ask for one clear thing: is your account locked?",
+   "opts": [
+    {
+     "ja": "はい。アカウントがロックされていないか、確認していただけますか。",
+     "ro": "Hai. Akaunto ga rokku sarete inai ka, kakunin shite itadakemasu ka",
+     "en": "Yes. Could you check whether our account is locked?",
+     "v": 2,
+     "note": "One clear thing to check, and a polite question. That is all she needs to start.",
+     "s": 106.81,
+     "e": 111.06,
+     "f": "はい。アカウントがロックされていないか、{確認|かくにん}していただけますか。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、アカウントを、見てもらえますか。",
+     "ro": "Hai, akaunto wo, mite moraemasu ka",
+     "en": "Yes, could you look at the account?",
+     "v": 1,
+     "note": "Good with a colleague. With a client, 確認していただけますか is more polite.",
+     "s": 111.96,
+     "e": 114.09,
+     "f": "はい、アカウントを、{見|み}てもらえますか。",
+     "g": []
+    },
+    {
+     "ja": "いえ、大丈夫です。",
+     "ro": "Ie, daijoubu desu",
+     "en": "No, it is fine.",
+     "v": 0,
+     "note": "You just said no to her help. Here, 大丈夫です closes the door.",
+     "f": "いえ、{大丈夫|だいじょうぶ}です。",
+     "g": []
+    },
+    {
+     "ja": "はい、早く、直してください。",
+     "ro": "Hai, hayaku, naoshite kudasai",
+     "en": "Yes, fix it quickly.",
+     "v": 0,
+     "note": "That is an order to your client. And you do not know yet what is broken.",
+     "f": "はい、{早|はや}く、{直|なお}してください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    114.99,
+    120.32
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "分かりました。すぐ、情シスに聞いてみます。ちなみに、納期は、大丈夫ですか。",
+     "en": "All right. I will ask our IT department right away. By the way, is the deadline all right?",
+     "s": 121.22,
+     "e": 126.55,
+     "f": "{分|わ}かりました。すぐ、{情|じょう}シスに{聞|き}いてみます。ちなみに、{納期|のうき}は、{大丈夫|だいじょうぶ}ですか。"
+    }
+   ],
+   "ask": "If you can connect by tomorrow, you will still finish on time.",
+   "opts": [
+    {
+     "ja": "はい。明日までに接続できれば、納期には間に合います。",
+     "ro": "Hai. Ashita made ni setsuzoku dekireba, nouki ni wa maniaimasu",
+     "en": "Yes. If we can connect by tomorrow, we will meet the deadline.",
+     "v": 2,
+     "note": "Yes, with a condition. 〜できれば also tells her that it is urgent.",
+     "s": 127.9,
+     "e": 132.74,
+     "f": "はい。{明日|あした}までに{接続|せつぞく}できれば、{納期|のうき}には{間|ま}に{合|あ}います。",
+     "g": []
+    },
+    {
+     "ja": "はい、間に合うと思います。",
+     "ro": "Hai, maniau to omoimasu",
+     "en": "Yes, I think we will make it.",
+     "v": 1,
+     "note": "Good. Tell her what you need for that, and she will hurry for you.",
+     "s": 133.64,
+     "e": 135.11,
+     "f": "はい、{間|ま}に{合|あ}うと{思|おも}います。",
+     "g": []
+    },
+    {
+     "ja": "それは、情シスに、聞いてください。",
+     "ro": "Sore wa, joushisu ni, kiite kudasai",
+     "en": "Please ask the IT department about that.",
+     "v": 0,
+     "note": "情シス is their IT department. The deadline is your promise, not theirs.",
+     "f": "それは、{情|じょう}シスに、{聞|き}いてください。",
+     "g": []
+    },
+    {
+     "ja": "納期は、もう、無理です。",
+     "ro": "Nouki wa, mou, muri desu",
+     "en": "The deadline is already impossible.",
+     "v": 0,
+     "note": "Say that only when it is true. You still have one more day.",
+     "f": "{納期|のうき}は、もう、{無理|むり}です。",
+     "g": [
+      [
+       "無理",
+       "impossible"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    136.01,
+    141.66
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "よかったです。お貸しした端末は、問題ないですか。",
+     "en": "Good. And the devices we lent you, no problems there?",
+     "s": 142.56,
+     "e": 146.29,
+     "f": "よかったです。お{貸|か}しした{端末|たんまつ}は、{問題|もんだい}ないですか。"
+    }
+   ],
+   "ask": "They lent you two phones for testing. One of them does not turn on any more.",
+   "opts": [
+    {
+     "ja": "実は、お借りしている端末が、1台、起動しないんです。",
+     "ro": "Jitsu wa, okari shite iru tanmatsu ga, ichidai, kidou shinai n desu",
+     "en": "Actually, one of the devices you lent us does not start.",
+     "v": 2,
+     "note": "実は gets her ready for bad news. お借りしている is the polite way to say she lent it to you.",
+     "s": 147.64,
+     "e": 152.24,
+     "f": "{実|じつ}は、お{借|か}りしている{端末|たんまつ}が、1{台|だい}、{起動|きどう}しないんです。",
+     "g": []
+    },
+    {
+     "ja": "1台、電源が、入りません。",
+     "ro": "Ichidai, dengen ga, hairimasen",
+     "en": "One of them does not turn on.",
+     "v": 1,
+     "note": "Clear and correct. Start with 実は, and it sounds less sudden.",
+     "s": 153.14,
+     "e": 155.11,
+     "f": "1{台|だい}、{電源|でんげん}が、{入|はい}りません。",
+     "g": []
+    },
+    {
+     "ja": "はい、問題ないです。",
+     "ro": "Hai, mondai nai desu",
+     "en": "Right, no problem.",
+     "v": 0,
+     "note": "You promised to report on the same day. This is the moment to say it.",
+     "f": "はい、{問題|もんだい}ないです。",
+     "g": []
+    },
+    {
+     "ja": "あの端末は、死にました。",
+     "ro": "Ano tanmatsu wa, shinimashita",
+     "en": "That device died.",
+     "v": 0,
+     "note": "Engineers say this to each other. To the client, say 起動しません.",
+     "f": "あの{端末|たんまつ}は、{死|し}にました。",
+     "g": []
+    }
+   ],
+   "tip": [
+    156.01,
+    161.49
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "え、端末もですか。",
+     "en": "What, a device as well?",
+     "s": 162.39,
+     "e": 163.66,
+     "f": "え、{端末|たんまつ}もですか。"
+    },
+    {
+     "w": "K",
+     "ja": "そうでしたか。じゃあ、代替機を、お送りしましょうか。",
+     "en": "Oh, I see. Then shall we send you a replacement?",
+     "s": 164.11,
+     "e": 167.24,
+     "f": "そうでしたか。じゃあ、{代替機|だいたいき}を、お{送|おく}りしましょうか。"
+    }
+   ],
+   "ask": "A 代替機 takes the place of the broken one. You need the same model, right after New Year.",
+   "opts": [
+    {
+     "ja": "はい、お願いします。できれば、同じ機種を、年明けすぐに、いただけますか。",
+     "ro": "Hai, onegai shimasu. Dekireba, onaji kishu wo, toshiake sugu ni, itadakemasu ka",
+     "en": "Yes, please. If possible, could we have the same model right after New Year?",
+     "v": 2,
+     "note": "Say yes, then which one and by when. できれば keeps the date polite.",
+     "s": 168.59,
+     "e": 174.46,
+     "f": "はい、お{願|ねが}いします。できれば、{同|おな}じ{機種|きしゅ}を、{年明|としあ}けすぐに、いただけますか。",
+     "g": []
+    },
+    {
+     "ja": "はい、お願いします。助かります。",
+     "ro": "Hai, onegai shimasu. Tasukarimasu",
+     "en": "Yes, please. That helps a lot.",
+     "v": 1,
+     "note": "Warm and natural. Say which model and by when, and she does not have to ask.",
+     "s": 175.36,
+     "e": 177.21,
+     "f": "はい、お{願|ねが}いします。{助|たす}かります。",
+     "g": [
+      [
+       "助かり",
+       "it helps me"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、送ってもいいです。",
+     "ro": "Hai, okutte mo ii desu",
+     "en": "Yes, you may send it.",
+     "v": 0,
+     "note": "〜てもいいです gives permission. But you are the one who needs the help.",
+     "f": "はい、{送|おく}ってもいいです。",
+     "g": []
+    },
+    {
+     "ja": "代替機は、いりません。新しい端末を、ください。",
+     "ro": "Daitaiki wa, irimasen. Atarashii tanmatsu wo, kudasai",
+     "en": "We do not need a replacement. Give us a new device.",
+     "v": 0,
+     "note": "代替機 is what you need: a device in place of the broken one. You just said no to it.",
+     "f": "{代替機|だいたいき}は、いりません。{新|あたら}しい{端末|たんまつ}を、ください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    178.11,
+    185.18
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "分かりました。手配しておきますね。それまで、テストは、止まってしまいますか。",
+     "en": "All right, I will arrange it. Until then, will the testing stop?",
+     "s": 186.08,
+     "e": 190.95,
+     "f": "{分|わ}かりました。{手配|てはい}しておきますね。それまで、テストは、{止|と}まってしまいますか。"
+    }
+   ],
+   "ask": "No. While you wait, you can prepare the test data.",
+   "opts": [
+    {
+     "ja": "いえ、その間に、テストデータの準備を、進めておきます。",
+     "ro": "Ie, sono aida ni, tesuto deeta no junbi wo, susumete okimasu",
+     "en": "No, in the meantime we will go ahead and prepare the test data.",
+     "v": 2,
+     "note": "Never only wait. その間に means while we wait, and 進めておきます means it will be ready when you need it.",
+     "s": 192.3,
+     "e": 197.22,
+     "f": "いえ、その{間|あいだ}に、テストデータの{準備|じゅんび}を、{進|すす}めておきます。",
+     "g": []
+    },
+    {
+     "ja": "いえ、できるところから、進めます。",
+     "ro": "Ie, dekiru tokoro kara, susumemasu",
+     "en": "No, we will go on with what we can do.",
+     "v": 1,
+     "note": "Very natural. Say what it is, and she can relax.",
+     "s": 198.12,
+     "e": 200.31,
+     "f": "いえ、できるところから、{進|すす}めます。",
+     "g": []
+    },
+    {
+     "ja": "はい、待っています。",
+     "ro": "Hai, matte imasu",
+     "en": "Yes, we are waiting.",
+     "v": 0,
+     "note": "She hears that more days are lost. Say what you can do while you wait.",
+     "f": "はい、{待|ま}っています。",
+     "g": []
+    },
+    {
+     "ja": "はい、それまで、休みます。",
+     "ro": "Hai, sore made, yasumimasu",
+     "en": "Yes, we will rest until then.",
+     "v": 0,
+     "note": "A lovely idea. Do not say it to the client.",
+     "f": "はい、それまで、{休|やす}みます。",
+     "g": []
+    }
+   ],
+   "tip": [
+    201.21,
+    206.86
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "安心しました。では、皆さん、よいお年を。",
+     "en": "That is a relief. Well then, happy New Year, everyone.",
+     "s": 207.76,
+     "e": 210.85,
+     "f": "{安心|あんしん}しました。では、{皆|みな}さん、よいお{年|とし}を。"
+    }
+   ],
+   "ask": "This was your last meeting of the year. Say goodbye.",
+   "opts": [
+    {
+     "ja": "よいお年を。来年も、よろしくお願いします。",
+     "ro": "Yoi otoshi wo. Rainen mo, yoroshiku onegai shimasu",
+     "en": "Happy New Year. We look forward to working with you next year too.",
+     "v": 2,
+     "note": "Say よいお年を until 31 December. From 1 January it is あけましておめでとうございます.",
+     "s": 212.2,
+     "e": 215.34,
+     "f": "よいお{年|とし}を。{来年|らいねん}も、よろしくお{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "はい、よいお年を。",
+     "ro": "Hai, yoi otoshi wo",
+     "en": "Yes, happy New Year.",
+     "v": 1,
+     "note": "Friendly and fine. With a client, add 来年も、よろしくお願いします.",
+     "s": 216.24,
+     "e": 217.45,
+     "f": "はい、よいお{年|とし}を。",
+     "g": []
+    },
+    {
+     "ja": "あけまして、おめでとうございます。",
+     "ro": "Akemashite, omedetou gozaimasu",
+     "en": "Happy New Year.",
+     "v": 0,
+     "note": "Too early! In Japan you say this only from 1 January.",
+     "f": "あけまして、おめでとうございます。",
+     "g": []
+    },
+    {
+     "ja": "さようなら。お元気で。",
+     "ro": "Sayounara. Ogenki de",
+     "en": "Goodbye. Take care.",
+     "v": 0,
+     "note": "This sounds as if you will never meet again.",
+     "f": "さようなら。お{元気|げんき}で。",
+     "g": []
+    }
+   ],
+   "tip": [
+    218.35,
+    222.73
+   ]
+  }
+ ],
+ "words": [
+  [
+   "定例",
+   "ていれい",
+   "the regular meeting"
+  ],
+  [
+   "リモートデスクトップ",
+   "りもーとですくとっぷ",
+   "using a computer that is somewhere else"
+  ],
+  [
+   "切り分け",
+   "きりわけ",
+   "finding which part is broken"
+  ],
+  [
+   "認証エラー",
+   "にんしょうえらー",
+   "the system does not accept your login"
+  ],
+  [
+   "情シス",
+   "じょうしす",
+   "the IT department"
+  ],
+  [
+   "納期",
+   "のうき",
+   "the deadline"
+  ],
+  [
+   "端末",
+   "たんまつ",
+   "a device"
+  ],
+  [
+   "起動",
+   "きどう",
+   "starting up"
+  ],
+  [
+   "代替機",
+   "だいたいき",
+   "a replacement device"
+  ],
+  [
+   "手配",
+   "てはい",
+   "arranging something"
+  ],
+  [
+   "年明け",
+   "としあけ",
+   "right after New Year"
+  ],
+  [
+   "初耳",
+   "はつみみ",
+   "news to me"
+  ]
+ ]
+}

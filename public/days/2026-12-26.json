@@ -1,0 +1,507 @@
+{
+ "id": "call",
+ "title": "A call from the client",
+ "job": "Client call",
+ "role": "You are Priya, bridge engineer",
+ "brief": "The client, Yamamoto, calls with a problem. Your manager Tanaka is on the call too.",
+ "buzz": [
+  0.5,
+  1.45
+ ],
+ "people": [
+  {
+   "w": "Y",
+   "name": "Yamamoto",
+   "job": "Client"
+  },
+  {
+   "w": "T",
+   "name": "Tanaka",
+   "job": "Your manager"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "お疲れさまです。すみません、朝から。今、大丈夫ですか。",
+     "s": 2.35,
+     "e": 6.02,
+     "en": "Hello. Sorry to call so early. Is now a good time?",
+     "f": "お{疲|つか}れさまです。すみません、{朝|あさ}から。{今|いま}、{大丈夫|だいじょうぶ}ですか。"
+    },
+    {
+     "w": "T",
+     "ja": "お疲れさまです。はい、大丈夫です。今日は、プリヤさんも入ってます。",
+     "s": 6.47,
+     "e": 12.09,
+     "en": "Hello. Yes, it is fine. Priya-san is with us today too.",
+     "f": "お{疲|つか}れさまです。はい、{大丈夫|だいじょうぶ}です。{今日|きょう}は、プリヤさんも{入|はい}ってます。"
+    },
+    {
+     "w": "Y",
+     "ja": "あ、プリヤさん、初めまして。山本です。よろしくお願いします。",
+     "s": 12.54,
+     "e": 16.45,
+     "en": "Ah, Priya-san, nice to meet you. I am Yamamoto. I look forward to working with you.",
+     "f": "あ、プリヤさん、{初|はじ}めまして。{山本|やまもと}です。よろしくお{願|ねが}いします。"
+    }
+   ],
+   "ask": "Yamamoto greets you. It is your first call with him.",
+   "opts": [
+    {
+     "ja": "プリヤと申します。よろしくお願いいたします。",
+     "ro": "Puriya to moushimasu. Yoroshiku onegai itashimasu",
+     "en": "My name is Priya. I look forward to working with you.",
+     "v": 2,
+     "note": "Say your name first, then the greeting. よろしく alone sounds bare the first time you meet.",
+     "s": 17.8,
+     "e": 20.64,
+     "f": "プリヤと{申|もう}します。よろしくお{願|ねが}いいたします。",
+     "g": [
+      [
+       "と申します",
+       "my name is (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "お疲れさまでした。",
+     "ro": "Otsukaresama deshita",
+     "en": "Good work today.",
+     "v": 0,
+     "note": "This is for when the work is over. The call has only just started.",
+     "f": "お{疲|つか}れさまでした。",
+     "g": []
+    },
+    {
+     "ja": "はい、分かりました。",
+     "ro": "Hai, wakarimashita",
+     "en": "Yes, understood.",
+     "v": 0,
+     "note": "He said hello. He has not asked you for anything yet.",
+     "f": "はい、{分|わ}かりました。",
+     "g": []
+    },
+    {
+     "ja": "よろしくお願いします。",
+     "ro": "Yoroshiku onegai shimasu",
+     "en": "Nice to meet you.",
+     "v": 1,
+     "note": "Right, but bare. Say your name first, and use いたします with a client.",
+     "s": 21.54,
+     "e": 22.9,
+     "f": "よろしくお{願|ねが}いします。",
+     "g": []
+    }
+   ],
+   "tip": [
+    23.8,
+    27.76
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "えーっと、分かりにくかったら、遠慮なく言ってくださいね。",
+     "s": 28.66,
+     "e": 31.84,
+     "en": "Um, if anything is hard to follow, please just say so.",
+     "f": "えーっと、{分|わ}かりにくかったら、{遠慮|えんりょ}なく{言|い}ってくださいね。"
+    }
+   ],
+   "ask": "He tells you to speak up if something is hard to follow.",
+   "opts": [
+    {
+     "ja": "はい、ありがとうございます。",
+     "ro": "Hai, arigatou gozaimasu",
+     "en": "Yes, thank you.",
+     "v": 2,
+     "note": "He is being kind, so thank him. That is all you need.",
+     "s": 33.19,
+     "e": 34.73,
+     "f": "はい、ありがとうございます。",
+     "g": []
+    },
+    {
+     "ja": "いえ、結構です。",
+     "ro": "Ie, kekkou desu",
+     "en": "No, thank you.",
+     "v": 0,
+     "note": "This turns his kindness down, and it sounds cold.",
+     "f": "いえ、{結構|けっこう}です。",
+     "g": [
+      [
+       "結構です",
+       "no thank you"
+      ]
+     ]
+    },
+    {
+     "ja": "すみませんでした。",
+     "ro": "Sumimasen deshita",
+     "en": "I am sorry for what I did.",
+     "v": 0,
+     "note": "You did nothing wrong, so there is nothing to be sorry for.",
+     "f": "すみませんでした。",
+     "g": []
+    },
+    {
+     "ja": "はい、分かりました。",
+     "ro": "Hai, wakarimashita",
+     "en": "Yes, understood.",
+     "v": 1,
+     "note": "Fine, but he was being kind, so thank him.",
+     "s": 35.63,
+     "e": 36.75,
+     "f": "はい、{分|わ}かりました。",
+     "g": []
+    }
+   ],
+   "tip": [
+    37.65,
+    40.56
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "実は、昨日の夜から、在庫データのAPI連携が、こけてまして。",
+     "s": 41.46,
+     "e": 46.17,
+     "en": "Well, since last night the API link for the stock data has been failing.",
+     "f": "{実|じつ}は、{昨日|きのう}の{夜|よる}から、{在庫|ざいこ}データのAPI{連携|れんけい}が、こけてまして。"
+    },
+    {
+     "w": "Y",
+     "ja": "夜間バッチが、途中で、止まってるみたいなんです。",
+     "s": 46.62,
+     "e": 49.16,
+     "en": "The night batch seems to be stopping halfway.",
+     "f": "{夜間|やかん}バッチが、{途中|とちゅう}で、{止|と}まってるみたいなんです。"
+    }
+   ],
+   "ask": "The client has just told you his system is failing.",
+   "opts": [
+    {
+     "ja": "ご迷惑をおかけして、申し訳ありません。",
+     "ro": "Gomeiwaku wo okake shite, moushiwake arimasen",
+     "en": "I am sorry for the trouble.",
+     "v": 2,
+     "note": "His work has stopped, so this comes first. You are sorry for the trouble. It does not say whose fault it is.",
+     "s": 50.51,
+     "e": 53.7,
+     "f": "ご{迷惑|めいわく}をおかけして、{申|もう}し{訳|わけ}ありません。",
+     "g": [
+      [
+       "迷惑",
+       "trouble"
+      ],
+      [
+       "申し訳",
+       "excuse, apology"
+      ]
+     ]
+    },
+    {
+     "ja": "ありがとうございます。",
+     "ro": "Arigatou gozaimasu",
+     "en": "Thank you.",
+     "v": 0,
+     "note": "He just told you something is broken. There is nothing to thank him for yet.",
+     "f": "ありがとうございます。",
+     "g": []
+    },
+    {
+     "ja": "大変ですね。",
+     "ro": "Taihen desu ne",
+     "en": "That sounds hard.",
+     "v": 0,
+     "note": "It sounds as if this is his problem and not yours.",
+     "f": "{大変|たいへん}ですね。",
+     "g": [
+      [
+       "大変",
+       "hard, tough"
+      ]
+     ]
+    },
+    {
+     "ja": "承知いたしました。",
+     "ro": "Shouchi itashimashita",
+     "en": "Understood.",
+     "v": 1,
+     "note": "Polite, but a little cold when his system is down. Say sorry for the trouble first.",
+     "s": 54.6,
+     "e": 55.68,
+     "f": "{承知|しょうち}いたしました。",
+     "g": [
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    56.58,
+    60.93
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "昨日のリリースの影響、かもしれないですね。じゃあ、プリヤさん、まず、サーバー側のログを、見てもらえますか。",
+     "s": 61.83,
+     "e": 70.91,
+     "en": "It may be because of yesterday’s release. Priya-san, could you first look at the logs on the server side?",
+     "f": "{昨日|きのう}のリリースの{影響|えいきょう}、かもしれないですね。じゃあ、プリヤさん、まず、サーバー{側|がわ}のログを、{見|み}てもらえますか。"
+    }
+   ],
+   "ask": "Your manager asks you to look at the server logs.",
+   "opts": [
+    {
+     "ja": "承知いたしました。確認いたします。",
+     "ro": "Shouchi itashimashita. Kakunin itashimasu",
+     "en": "Certainly. I will check.",
+     "v": 2,
+     "note": "Say yes, then say what you will do. The client is listening too, so the polite form is right.",
+     "s": 72.26,
+     "e": 74.48,
+     "f": "{承知|しょうち}いたしました。{確認|かくにん}いたします。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ],
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "分かりました。確認します。",
+     "ro": "Wakarimashita. Kakunin shimasu",
+     "en": "Understood. I will check.",
+     "v": 1,
+     "note": "Perfect when it is only you and your manager. With a client on the call, 承知いたしました is safer.",
+     "s": 75.38,
+     "e": 76.99,
+     "f": "{分|わ}かりました。{確認|かくにん}します。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ]
+     ]
+    },
+    {
+     "ja": "いいですよ。",
+     "ro": "Ii desu yo",
+     "en": "Sure, I do not mind.",
+     "v": 0,
+     "note": "It sounds as if you are doing him a favour.",
+     "f": "いいですよ。",
+     "g": []
+    },
+    {
+     "ja": "今、忙しいです。",
+     "ro": "Ima, isogashii desu",
+     "en": "I am busy now.",
+     "v": 0,
+     "note": "Too blunt, and the client is listening. If you are busy, say when you can do it.",
+     "f": "{今|いま}、{忙|いそが}しいです。",
+     "g": [
+      [
+       "忙しい",
+       "busy"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    77.89,
+    81.3
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "ありがとうございます。じゃあ、二時ぐらいに、一度、状況を共有してもらっても、いいですか。",
+     "s": 82.2,
+     "e": 88.09,
+     "en": "Thank you. Then could you share the status with us once, at about 2?",
+     "f": "ありがとうございます。じゃあ、{二時|にじ}ぐらいに、{一度|いちど}、{状況|じょうきょう}を{共有|きょうゆう}してもらっても、いいですか。"
+    }
+   ],
+   "ask": "The client wants a status update at about 2.",
+   "opts": [
+    {
+     "ja": "承知いたしました。二時にご連絡いたします。",
+     "ro": "Shouchi itashimashita. Niji ni gorenraku itashimasu",
+     "en": "Certainly. I will contact you at 2.",
+     "v": 2,
+     "note": "承知いたしました is the safe yes to a client. Saying the time back shows you caught it.",
+     "s": 89.44,
+     "e": 92.8,
+     "f": "{承知|しょうち}いたしました。{二時|にじ}にご{連絡|れんらく}いたします。",
+     "g": [
+      [
+       "連絡",
+       "contact"
+      ],
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "了解です。",
+     "ro": "Ryoukai desu",
+     "en": "Got it.",
+     "v": 0,
+     "note": "Fine with your own team. Too casual for a client.",
+     "f": "{了解|りょうかい}です。",
+     "g": []
+    },
+    {
+     "ja": "たぶん、大丈夫です。",
+     "ro": "Tabun, daijoubu desu",
+     "en": "Probably fine.",
+     "v": 0,
+     "note": "たぶん makes a client worry.",
+     "f": "たぶん、{大丈夫|だいじょうぶ}です。",
+     "g": [
+      [
+       "たぶん",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "ja": "分かりました。二時に連絡します。",
+     "ro": "Wakarimashita. Niji ni renraku shimasu",
+     "en": "Understood. I will contact you at 2.",
+     "v": 1,
+     "note": "Clear, just a little plain for a client.",
+     "s": 93.7,
+     "e": 96.05,
+     "f": "{分|わ}かりました。{二時|にじ}に{連絡|れんらく}します。",
+     "g": [
+      [
+       "連絡",
+       "contact"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    96.95,
+    101.3
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "助かります。じゃあ、失礼します。",
+     "s": 102.2,
+     "e": 103.77,
+     "en": "That helps. Goodbye, then.",
+     "f": "{助|たす}かります。じゃあ、{失礼|しつれい}します。"
+    }
+   ],
+   "ask": "The call is ending.",
+   "opts": [
+    {
+     "ja": "失礼いたします。",
+     "ro": "Shitsurei itashimasu",
+     "en": "Goodbye. (polite)",
+     "v": 2,
+     "note": "This is how a work call ends.",
+     "s": 105.12,
+     "e": 106.34,
+     "f": "{失礼|しつれい}いたします。",
+     "g": [
+      [
+       "失礼",
+       "excuse me, goodbye"
+      ]
+     ]
+    },
+    {
+     "ja": "さようなら。",
+     "ro": "Sayounara",
+     "en": "Goodbye.",
+     "v": 0,
+     "note": "It is in every textbook, but people do not end work calls with it.",
+     "f": "さようなら。",
+     "g": []
+    },
+    {
+     "ja": "じゃあ、またね。",
+     "ro": "Jaa, mata ne",
+     "en": "See you.",
+     "v": 0,
+     "note": "For friends only.",
+     "f": "じゃあ、またね。",
+     "g": []
+    },
+    {
+     "ja": "ありがとうございました。",
+     "ro": "Arigatou gozaimashita",
+     "en": "Thank you very much.",
+     "v": 1,
+     "note": "Warm and polite. 失礼いたします is what closes a call.",
+     "s": 107.24,
+     "e": 108.56,
+     "f": "ありがとうございました。",
+     "g": []
+    }
+   ],
+   "tip": [
+    109.46,
+    111.94
+   ]
+  }
+ ],
+ "words": [
+  [
+   "API連携",
+   "エーピーアイれんけい",
+   "two systems passing data"
+  ],
+  [
+   "こける",
+   "",
+   "to fail (casual)"
+  ],
+  [
+   "落ちる",
+   "おちる",
+   "to crash"
+  ],
+  [
+   "夜間バッチ",
+   "やかんバッチ",
+   "the job that runs at night"
+  ],
+  [
+   "サーバー側",
+   "サーバーがわ",
+   "the server side"
+  ],
+  [
+   "共有する",
+   "きょうゆうする",
+   "to share information"
+  ]
+ ]
+}

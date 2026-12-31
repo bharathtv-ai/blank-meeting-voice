@@ -1,0 +1,8 @@
+__pycache__/
+maker/m/
+maker/w/
+maker/out/
+.vercel/
+.env*
+!.env.example
+node_modules/

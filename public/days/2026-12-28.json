@@ -1,0 +1,482 @@
+{
+ "id": "desk",
+ "title": "Someone needs help",
+ "job": "IT support desk",
+ "role": "You are Priya, IT support",
+ "brief": "Takahashi from another department walks up to your desk. Your senior, Mori, sits next to you.",
+ "buzz": [
+  0.5,
+  1.45
+ ],
+ "people": [
+  {
+   "w": "H",
+   "name": "Takahashi",
+   "job": "Another department"
+  },
+  {
+   "w": "M",
+   "name": "Mori",
+   "job": "Your senior"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "すみません、今、いいですか。",
+     "s": 2.35,
+     "e": 4.0,
+     "en": "Excuse me, do you have a moment?",
+     "f": "すみません、{今|いま}、いいですか。"
+    }
+   ],
+   "ask": "She is standing at your desk.",
+   "opts": [
+    {
+     "ja": "はい、どうされましたか。",
+     "ro": "Hai, dou saremashita ka",
+     "en": "Yes, what happened?",
+     "v": 2,
+     "note": "The standard opening line of a support desk.",
+     "s": 5.35,
+     "e": 6.71,
+     "f": "はい、どうされましたか。",
+     "g": [
+      [
+       "どうされましたか",
+       "what happened? (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、何ですか。",
+     "ro": "Hai, nan desu ka",
+     "en": "Yes, what is it?",
+     "v": 0,
+     "note": "It can sound annoyed, as if she is bothering you.",
+     "f": "はい、{何|なん}ですか。",
+     "g": []
+    },
+    {
+     "ja": "ちょっと待って。",
+     "ro": "Chotto matte",
+     "en": "Wait a bit.",
+     "v": 0,
+     "note": "Too casual. If you really are busy: 少々お待ちください.",
+     "f": "ちょっと{待|ま}って。",
+     "g": []
+    },
+    {
+     "ja": "はい、大丈夫です。",
+     "ro": "Hai, daijoubu desu",
+     "en": "Yes, it is fine.",
+     "v": 1,
+     "note": "Fine. Asking what happened gets you to the problem faster.",
+     "s": 7.61,
+     "e": 8.85,
+     "f": "はい、{大丈夫|だいじょうぶ}です。",
+     "g": []
+    }
+   ],
+   "tip": [
+    9.75,
+    12.43
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "あの、VPNに、つながらなくて。パスワードを入れると、弾かれるんです。",
+     "s": 13.33,
+     "e": 19.48,
+     "en": "Um, I can’t connect to the VPN. When I enter my password, it gets rejected.",
+     "f": "あの、VPNに、つながらなくて。パスワードを{入|い}れると、{弾|はじ}かれるんです。"
+    }
+   ],
+   "ask": "She can’t get in. Find out more.",
+   "opts": [
+    {
+     "ja": "エラーは、何か出ていますか。",
+     "ro": "Eraa wa, nani ka dete imasu ka",
+     "en": "Do you see any error?",
+     "v": 2,
+     "note": "A good first question for almost any problem.",
+     "s": 20.83,
+     "e": 22.53,
+     "f": "エラーは、{何|なに}か{出|で}ていますか。",
+     "g": [
+      [
+       "エラー",
+       "error"
+      ]
+     ]
+    },
+    {
+     "ja": "それは、大変ですね。",
+     "ro": "Sore wa, taihen desu ne",
+     "en": "That sounds hard.",
+     "v": 1,
+     "note": "Kind, and a nice start. But she is waiting for you to help, so ask about the error next.",
+     "s": 23.43,
+     "e": 24.83,
+     "f": "それは、{大変|たいへん}ですね。",
+     "g": [
+      [
+       "大変",
+       "hard, tough"
+      ]
+     ]
+    },
+    {
+     "ja": "パスワードが間違っています。",
+     "ro": "Pasuwaado ga machigatte imasu",
+     "en": "Your password is wrong.",
+     "v": 0,
+     "note": "You are blaming her before you have checked.",
+     "f": "パスワードが{間違|まちが}っています。",
+     "g": [
+      [
+       "間違って",
+       "wrong"
+      ]
+     ]
+    },
+    {
+     "ja": "私には、分かりません。",
+     "ro": "Watashi ni wa, wakarimasen",
+     "en": "I don’t know.",
+     "v": 0,
+     "note": "It stops there. Ask one question, or call your senior.",
+     "f": "{私|わたし}には、{分|わ}かりません。",
+     "g": []
+    }
+   ],
+   "tip": [
+    25.73,
+    28.93
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "アカウントがロックされました、って出てます。あの、昨日、スマホを機種変したんですけど。",
+     "s": 29.83,
+     "e": 37.17,
+     "en": "It says my account has been locked. Um, I changed to a new phone yesterday...",
+     "f": "アカウントがロックされました、って{出|で}てます。あの、{昨日|きのう}、スマホを{機種変|きしゅへん}したんですけど。"
+    },
+    {
+     "w": "M",
+     "ja": "あ、じゃあ、二段階認証ですね。プリヤさん、ロックの解除と、リセット、お願いできますか。",
+     "s": 37.62,
+     "e": 44.35,
+     "en": "Ah, then it is the two-step login. Priya-san, could you remove the lock and reset it?",
+     "f": "あ、じゃあ、{二段階認証|にだんかいにんしょう}ですね。プリヤさん、ロックの{解除|かいじょ}と、リセット、お{願|ねが}いできますか。"
+    }
+   ],
+   "ask": "Your senior gives you the job.",
+   "opts": [
+    {
+     "ja": "はい、すぐやります。",
+     "ro": "Hai, sugu yarimasu",
+     "en": "Yes, I will do it right away.",
+     "v": 2,
+     "note": "Quick and warm. Right for a teammate.",
+     "s": 45.7,
+     "e": 46.77,
+     "f": "はい、すぐやります。",
+     "g": []
+    },
+    {
+     "ja": "承知いたしました。",
+     "ro": "Shouchi itashimashita",
+     "en": "Certainly.",
+     "v": 1,
+     "note": "Correct, only a little stiff for the person at the next desk. Keep it for clients.",
+     "s": 47.67,
+     "e": 48.87,
+     "f": "{承知|しょうち}いたしました。",
+     "g": [
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "私が、ですか。",
+     "ro": "Watashi ga, desu ka",
+     "en": "Me?",
+     "v": 0,
+     "note": "It sounds like a complaint.",
+     "f": "{私|わたし}が、ですか。",
+     "g": []
+    },
+    {
+     "ja": "後でやります。",
+     "ro": "Ato de yarimasu",
+     "en": "I will do it later.",
+     "v": 0,
+     "note": "She cannot work until it is fixed. At least say when.",
+     "f": "{後|あと}でやります。",
+     "g": []
+    }
+   ],
+   "tip": [
+    49.77,
+    52.04
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "すみません。どれぐらい、かかりますか。",
+     "s": 52.94,
+     "e": 55.03,
+     "en": "Sorry about this. How long will it take?",
+     "f": "すみません。どれぐらい、かかりますか。"
+    }
+   ],
+   "ask": "It takes about ten minutes. Tell her.",
+   "opts": [
+    {
+     "ja": "十分ほど、お待ちいただけますか。",
+     "ro": "Juppun hodo, omachi itadakemasu ka",
+     "en": "Could you wait about ten minutes?",
+     "v": 2,
+     "note": "A clear number, and a polite request.",
+     "s": 56.38,
+     "e": 58.5,
+     "f": "{十分|じゅっぷん}ほど、お{待|ま}ちいただけますか。",
+     "g": [
+      [
+       "お待ち",
+       "wait (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "すぐです。",
+     "ro": "Sugu desu",
+     "en": "Very soon.",
+     "v": 0,
+     "note": "すぐ could be one minute or one hour. Give a number.",
+     "f": "すぐです。",
+     "g": []
+    },
+    {
+     "ja": "とにかく、待ってください。",
+     "ro": "Tonikaku, matte kudasai",
+     "en": "Just wait, please.",
+     "v": 0,
+     "note": "It sounds irritated.",
+     "f": "とにかく、{待|ま}ってください。",
+     "g": [
+      [
+       "とにかく",
+       "anyway, just"
+      ]
+     ]
+    },
+    {
+     "ja": "十分ぐらいです。",
+     "ro": "Juppun gurai desu",
+     "en": "About ten minutes.",
+     "v": 1,
+     "note": "Clear, and that is what matters. お待ちいただけますか makes it kinder.",
+     "s": 59.4,
+     "e": 60.58,
+     "f": "{十分|じゅっぷん}ぐらいです。",
+     "g": []
+    }
+   ],
+   "tip": [
+    61.48,
+    64.94
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "分かりました。助かります。",
+     "s": 65.84,
+     "e": 67.45,
+     "en": "Understood. That helps.",
+     "f": "{分|わ}かりました。{助|たす}かります。"
+    }
+   ],
+   "ask": "Ten minutes later, the account is unlocked. Go and tell her.",
+   "opts": [
+    {
+     "ja": "お待たせしました。解除できました。",
+     "ro": "Omatase shimashita. Kaijo dekimashita",
+     "en": "Thanks for waiting. It is unlocked.",
+     "v": 2,
+     "note": "お待たせしました every time someone has waited for you, even for a minute.",
+     "s": 68.8,
+     "e": 71.17,
+     "f": "お{待|ま}たせしました。{解除|かいじょ}できました。",
+     "g": [
+      [
+       "解除",
+       "removing a lock"
+      ],
+      [
+       "お待たせ",
+       "kept you waiting"
+      ]
+     ]
+    },
+    {
+     "ja": "終わった。",
+     "ro": "Owatta",
+     "en": "Done.",
+     "v": 0,
+     "note": "You can say this to yourself, not to her.",
+     "f": "{終|お}わった。",
+     "g": []
+    },
+    {
+     "ja": "遅くなって、申し訳ございませんでした。",
+     "ro": "Osoku natte, moushiwake gozaimasen deshita",
+     "en": "I am terribly sorry for the delay.",
+     "v": 0,
+     "note": "You said ten minutes and it took ten minutes. No need for such a heavy apology.",
+     "f": "{遅|おそ}くなって、{申|もう}し{訳|わけ}ございませんでした。",
+     "g": [
+      [
+       "申し訳",
+       "excuse, apology"
+      ],
+      [
+       "遅く",
+       "late"
+      ]
+     ]
+    },
+    {
+     "ja": "解除しました。",
+     "ro": "Kaijo shimashita",
+     "en": "I unlocked it.",
+     "v": 1,
+     "note": "Correct. She waited for you, so start with お待たせしました.",
+     "s": 72.07,
+     "e": 73.03,
+     "f": "{解除|かいじょ}しました。",
+     "g": [
+      [
+       "解除",
+       "removing a lock"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    73.93,
+    77.4
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "H",
+     "ja": "あ、入れました！ありがとうございます。",
+     "s": 78.3,
+     "e": 80.82,
+     "en": "Oh, I’m in! Thank you.",
+     "f": "あ、{入|はい}れました！ありがとうございます。"
+    }
+   ],
+   "ask": "She is happy.",
+   "opts": [
+    {
+     "ja": "いえ、また何かあれば、言ってください。",
+     "ro": "Ie, mata nani ka areba, itte kudasai",
+     "en": "Not at all. Tell me if anything else comes up.",
+     "v": 2,
+     "note": "Friendly, and it leaves the door open.",
+     "s": 82.17,
+     "e": 84.58,
+     "f": "いえ、また{何|なに}かあれば、{言|い}ってください。",
+     "g": []
+    },
+    {
+     "ja": "どういたしまして。",
+     "ro": "Dou itashimashite",
+     "en": "You are welcome.",
+     "v": 1,
+     "note": "Correct, but more textbook than office. People usually say いえ or いえいえ.",
+     "s": 85.48,
+     "e": 86.59,
+     "f": "どういたしまして。",
+     "g": []
+    },
+    {
+     "ja": "当たり前です。",
+     "ro": "Atarimae desu",
+     "en": "Of course I did.",
+     "v": 0,
+     "note": "It sounds proud or annoyed.",
+     "f": "{当|あ}たり{前|まえ}です。",
+     "g": [
+      [
+       "当たり前",
+       "of course, obvious"
+      ]
+     ]
+    },
+    {
+     "ja": "次は、気をつけてください。",
+     "ro": "Tsugi wa, ki wo tsukete kudasai",
+     "en": "Be careful next time.",
+     "v": 0,
+     "note": "She did nothing wrong. Do not scold her.",
+     "f": "{次|つぎ}は、{気|き}をつけてください。",
+     "g": [
+      [
+       "気をつけて",
+       "be careful"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    87.49,
+    91.39
+   ]
+  }
+ ],
+ "words": [
+  [
+   "弾かれる",
+   "はじかれる",
+   "to be rejected by the system"
+  ],
+  [
+   "ロックがかかる",
+   "",
+   "to get locked"
+  ],
+  [
+   "機種変",
+   "きしゅへん",
+   "changing to a new phone"
+  ],
+  [
+   "二段階認証",
+   "にだんかいにんしょう",
+   "two-step login"
+  ],
+  [
+   "解除",
+   "かいじょ",
+   "removing a lock"
+  ]
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "id": "asakai",
+ "title": "The morning stand-up",
+ "job": "Morning stand-up",
+ "role": "You are Priya, developer",
+ "brief": "It is 9:30. Your manager Tanaka and your teammate Suzuki are at the table. Everyone says what they did, what they will do, and what is blocking them.",
+ "buzz": [
+  0.5,
+  1.36
+ ],
+ "people": [
+  {
+   "w": "T",
+   "name": "Tanaka",
+   "job": "Your manager"
+  },
+  {
+   "w": "Z",
+   "name": "Suzuki",
+   "job": "Your teammate"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "おはようございます。じゃあ、朝会、始めましょうか。",
+     "en": "Good morning. Shall we start the morning meeting?",
+     "s": 2.26,
+     "e": 6.22,
+     "f": "おはようございます。じゃあ、{朝会|あさかい}、{始|はじ}めましょうか。"
+    }
+   ],
+   "ask": "Tanaka opens the meeting.",
+   "opts": [
+    {
+     "ja": "おはようございます。よろしくお願いします。",
+     "ro": "Ohayou gozaimasu. Yoroshiku onegai shimasu",
+     "en": "Good morning. Let’s have a good meeting.",
+     "v": 2,
+     "note": "This is how many teams open a meeting. Everybody says it together.",
+     "s": 7.57,
+     "e": 10.45,
+     "f": "おはようございます。よろしくお{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "おはようございます。",
+     "ro": "Ohayou gozaimasu",
+     "en": "Good morning.",
+     "v": 1,
+     "note": "Fine. With よろしくお願いします you also say you are ready to start.",
+     "s": 11.35,
+     "e": 12.49,
+     "f": "おはようございます。",
+     "g": []
+    },
+    {
+     "ja": "お疲れさまでした。",
+     "ro": "Otsukaresama deshita",
+     "en": "Good work today.",
+     "v": 0,
+     "note": "This is for when the work is finished. It is 9:30 in the morning.",
+     "f": "お{疲|つか}れさまでした。",
+     "g": []
+    },
+    {
+     "ja": "はい、どうぞ。",
+     "ro": "Hai, douzo",
+     "en": "Yes, go ahead.",
+     "v": 0,
+     "note": "It sounds as if you are the boss and he needs your permission.",
+     "f": "はい、どうぞ。",
+     "g": []
+    }
+   ],
+   "tip": [
+    13.39,
+    17.48
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "えーっと、じゃあ、鈴木さんから、お願いします。",
+     "en": "Um, Suzuki-san, please go first.",
+     "s": 18.38,
+     "e": 21.52,
+     "f": "えーっと、じゃあ、{鈴木|すずき}さんから、お{願|ねが}いします。"
+    },
+    {
+     "w": "Z",
+     "ja": "はい。昨日は、ログイン画面の、テストをしました。今日は、バグの修正をします。特に、困ってることは、ないです。",
+     "en": "Yesterday I tested the login screen. Today I will fix bugs. Nothing is blocking me.",
+     "s": 21.97,
+     "e": 30.86,
+     "f": "はい。{昨日|きのう}は、ログイン{画面|がめん}の、テストをしました。{今日|きょう}は、バグの{修正|しゅうせい}をします。{特|とく}に、{困|こま}ってることは、ないです。"
+    },
+    {
+     "w": "T",
+     "ja": "ありがとうございます。じゃあ、次、プリヤさん、お願いします。",
+     "en": "Thank you. Priya-san, you are next.",
+     "s": 31.31,
+     "e": 36.0,
+     "f": "ありがとうございます。じゃあ、{次|つぎ}、プリヤさん、お{願|ねが}いします。"
+    }
+   ],
+   "ask": "Your turn to report. Yesterday you finished building the search API.",
+   "opts": [
+    {
+     "ja": "はい。昨日は、検索APIの実装が終わりました。",
+     "ro": "Hai. Kinou wa, kensaku API no jissou ga owarimashita",
+     "en": "Yes. Yesterday I finished building the search API.",
+     "v": 2,
+     "note": "Same pattern as Suzuki: 昨日は, what you did, done.",
+     "s": 37.35,
+     "e": 41.7,
+     "f": "はい。{昨日|きのう}は、{検索|けんさく}APIの{実装|じっそう}が{終|お}わりました。",
+     "g": [
+      [
+       "実装",
+       "building it in code"
+      ],
+      [
+       "検索",
+       "search"
+      ]
+     ]
+    },
+    {
+     "ja": "はい。検索API、終わりました。",
+     "ro": "Hai. Kensaku API, owarimashita",
+     "en": "Yes. The search API is done.",
+     "v": 1,
+     "note": "Clear. Start with 昨日は and it fits the pattern everyone uses.",
+     "s": 42.6,
+     "e": 45.05,
+     "f": "はい。{検索|けんさく}API、{終|お}わりました。",
+     "g": [
+      [
+       "検索",
+       "search"
+      ]
+     ]
+    },
+    {
+     "ja": "特に、ないです。",
+     "ro": "Toku ni, nai desu",
+     "en": "Nothing really.",
+     "v": 0,
+     "note": "You finished a whole API! This sounds as if you did nothing.",
+     "f": "{特|とく}に、ないです。",
+     "g": []
+    },
+    {
+     "ja": "昨日は、忙しかったです。",
+     "ro": "Kinou wa, isogashikatta desu",
+     "en": "I was busy yesterday.",
+     "v": 0,
+     "note": "It says how you felt, not what you did.",
+     "f": "{昨日|きのう}は、{忙|いそが}しかったです。",
+     "g": [
+      [
+       "忙しかった",
+       "was busy"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    45.95,
+    51.33
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "お、早いですね。で、今日は、何をする予定ですか。",
+     "en": "Oh, that was quick. What do you plan to do today?",
+     "s": 52.23,
+     "e": 56.14,
+     "f": "お、{早|はや}いですね。で、{今日|きょう}は、{何|なに}をする{予定|よてい}ですか。"
+    }
+   ],
+   "ask": "Today you will write the tests.",
+   "opts": [
+    {
+     "ja": "今日は、テストを書く予定です。",
+     "ro": "Kyou wa, tesuto wo kaku yotei desu",
+     "en": "Today I plan to write the tests.",
+     "v": 2,
+     "note": "He asked with 予定, so you answer with 予定です. Easy and natural.",
+     "s": 57.49,
+     "e": 59.37,
+     "f": "{今日|きょう}は、テストを{書|か}く{予定|よてい}です。",
+     "g": [
+      [
+       "予定",
+       "plan"
+      ]
+     ]
+    },
+    {
+     "ja": "テストを書きます。",
+     "ro": "Tesuto wo kakimasu",
+     "en": "I will write tests.",
+     "v": 1,
+     "note": "Right and short. 今日は and 予定です make it a proper report.",
+     "s": 60.27,
+     "e": 61.32,
+     "f": "テストを{書|か}きます。",
+     "g": []
+    },
+    {
+     "ja": "いろいろ、やります。",
+     "ro": "Iroiro, yarimasu",
+     "en": "I will do various things.",
+     "v": 0,
+     "note": "Too vague. Name one real task.",
+     "f": "いろいろ、やります。",
+     "g": []
+    },
+    {
+     "ja": "まだ、決めていません。",
+     "ro": "Mada, kimete imasen",
+     "en": "I have not decided yet.",
+     "v": 0,
+     "note": "He will wonder what you are doing all day. Name the first thing you will do.",
+     "f": "まだ、{決|き}めていません。",
+     "g": [
+      [
+       "決めて",
+       "decide"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    62.22,
+    65.2
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "いいですね。何か、困ってることは、ありますか。",
+     "en": "Good. Is anything blocking you?",
+     "s": 66.1,
+     "e": 69.25,
+     "f": "いいですね。{何|なに}か、{困|こま}ってることは、ありますか。"
+    }
+   ],
+   "ask": "Something is blocking you: you can’t get into the test environment.",
+   "opts": [
+    {
+     "ja": "検証環境に入れなくて、困っています。",
+     "ro": "Kenshou kankyou ni hairenakute, komatte imasu",
+     "en": "I can’t get into the test environment, and I am stuck.",
+     "v": 2,
+     "note": "Say what is wrong, then 困っています. Now somebody can help you.",
+     "s": 70.6,
+     "e": 73.4,
+     "f": "{検証環境|けんしょうかんきょう}に{入|はい}れなくて、{困|こま}っています。",
+     "g": [
+      [
+       "検証環境",
+       "test environment"
+      ],
+      [
+       "困って",
+       "in trouble, stuck"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、ちょっと、困っています。",
+     "ro": "Hai, chotto, komatte imasu",
+     "en": "Yes, I am a little stuck.",
+     "v": 1,
+     "note": "Good that you spoke up. Say what the problem is and help comes faster.",
+     "s": 74.3,
+     "e": 75.64,
+     "f": "はい、ちょっと、{困|こま}っています。",
+     "g": [
+      [
+       "困って",
+       "in trouble, stuck"
+      ]
+     ]
+    },
+    {
+     "ja": "いえ、大丈夫です。",
+     "ro": "Ie, daijoubu desu",
+     "en": "No, I am fine.",
+     "v": 0,
+     "note": "The most common mistake of all. You are stuck, and now nobody knows.",
+     "f": "いえ、{大丈夫|だいじょうぶ}です。",
+     "g": []
+    },
+    {
+     "ja": "検証環境が、だめです。",
+     "ro": "Kenshou kankyou ga, dame desu",
+     "en": "The test environment is no good.",
+     "v": 0,
+     "note": "It sounds like a complaint. Say what you can’t do.",
+     "f": "{検証環境|けんしょうかんきょう}が、だめです。",
+     "g": [
+      [
+       "検証環境",
+       "test environment"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    76.54,
+    80.63
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Z",
+     "ja": "あ、もしかして、検証環境の、権限ですかね。私のほうで、申請しておきますよ。",
+     "en": "Ah, maybe it is the access rights for the test environment. I can request them for you.",
+     "s": 81.53,
+     "e": 88.52,
+     "f": "あ、もしかして、{検証環境|けんしょうかんきょう}の、{権限|けんげん}ですかね。{私|わたし}のほうで、{申請|しんせい}しておきますよ。"
+    }
+   ],
+   "ask": "Suzuki offers to help you.",
+   "opts": [
+    {
+     "ja": "ありがとうございます。助かります。",
+     "ro": "Arigatou gozaimasu. Tasukarimasu",
+     "en": "Thank you. That helps a lot.",
+     "v": 2,
+     "note": "助かります is the warm office way to say you needed that.",
+     "s": 89.87,
+     "e": 91.97,
+     "f": "ありがとうございます。{助|たす}かります。",
+     "g": [
+      [
+       "助かり",
+       "it helps me"
+      ]
+     ]
+    },
+    {
+     "ja": "すみません、お願いします。",
+     "ro": "Sumimasen, onegai shimasu",
+     "en": "Sorry for the trouble, please do.",
+     "v": 1,
+     "note": "Very natural too. A thank you feels warmer.",
+     "s": 92.87,
+     "e": 94.49,
+     "f": "すみません、お{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "いえ、結構です。",
+     "ro": "Ie, kekkou desu",
+     "en": "No, thank you.",
+     "v": 0,
+     "note": "You push away her help, and you are still stuck.",
+     "f": "いえ、{結構|けっこう}です。",
+     "g": [
+      [
+       "結構です",
+       "no thank you"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、早くしてください。",
+     "ro": "Hai, hayaku shite kudasai",
+     "en": "Yes, be quick please.",
+     "v": 0,
+     "note": "She is doing you a favour. Do not order her around.",
+     "f": "はい、{早|はや}くしてください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    95.39,
+    98.86
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "じゃあ、権限が出たら、テスト、お願いします。夕方に、一回、進捗を教えてもらえますか。",
+     "en": "Once you have access, please start testing. Could you tell me your progress in the evening?",
+     "s": 99.76,
+     "e": 107.99,
+     "f": "じゃあ、{権限|けんげん}が{出|で}たら、テスト、お{願|ねが}いします。{夕方|ゆうがた}に、{一回|いっかい}、{進捗|しんちょく}を{教|おし}えてもらえますか。"
+    }
+   ],
+   "ask": "He wants a progress update in the evening.",
+   "opts": [
+    {
+     "ja": "承知しました。夕方に、ご報告します。",
+     "ro": "Shouchi shimashita. Yuugata ni, gohoukoku shimasu",
+     "en": "Understood. I will report to you in the evening.",
+     "v": 2,
+     "note": "Yes, plus when. He does not have to remind you.",
+     "s": 109.34,
+     "e": 112.21,
+     "f": "{承知|しょうち}しました。{夕方|ゆうがた}に、ご{報告|ほうこく}します。",
+     "g": [
+      [
+       "報告",
+       "report"
+      ],
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、分かりました。",
+     "ro": "Hai, wakarimashita",
+     "en": "Yes, understood.",
+     "v": 1,
+     "note": "Fine with your manager. Say 夕方に back and he knows you caught the time.",
+     "s": 113.11,
+     "e": 114.26,
+     "f": "はい、{分|わ}かりました。",
+     "g": []
+    },
+    {
+     "ja": "進捗は、ないです。",
+     "ro": "Shinchoku wa, nai desu",
+     "en": "There is no progress.",
+     "v": 0,
+     "note": "He means this evening, not now.",
+     "f": "{進捗|しんちょく}は、ないです。",
+     "g": [
+      [
+       "進捗",
+       "progress"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、たぶん。",
+     "ro": "Hai, tabun",
+     "en": "Yes, probably.",
+     "v": 0,
+     "note": "たぶん makes him unsure whether he can count on you.",
+     "f": "はい、たぶん。",
+     "g": [
+      [
+       "たぶん",
+       "maybe"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    115.16,
+    119.36
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "T",
+     "ja": "はい。じゃあ、今日も一日、よろしくお願いします。",
+     "en": "Okay. Let’s have a good day, everyone.",
+     "s": 120.26,
+     "e": 123.49,
+     "f": "はい。じゃあ、{今日|きょう}も{一日|いちにち}、よろしくお{願|ねが}いします。"
+    }
+   ],
+   "ask": "Tanaka closes the meeting.",
+   "opts": [
+    {
+     "ja": "よろしくお願いします。",
+     "ro": "Yoroshiku onegai shimasu",
+     "en": "Let’s have a good day.",
+     "v": 2,
+     "note": "The meeting opens with it and closes with it. Just say it back.",
+     "s": 124.84,
+     "e": 126.23,
+     "f": "よろしくお{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "はい、頑張ります。",
+     "ro": "Hai, ganbarimasu",
+     "en": "Yes, I will do my best.",
+     "v": 1,
+     "note": "Friendly and positive. よろしくお願いします is what everybody else will be saying.",
+     "s": 127.13,
+     "e": 128.2,
+     "f": "はい、{頑張|がんば}ります。",
+     "g": [
+      [
+       "頑張り",
+       "do my best"
+      ]
+     ]
+    },
+    {
+     "ja": "さようなら。",
+     "ro": "Sayounara",
+     "en": "Goodbye.",
+     "v": 0,
+     "note": "You are not going anywhere. The day has just started.",
+     "f": "さようなら。",
+     "g": []
+    },
+    {
+     "ja": "お先に失礼します。",
+     "ro": "Osaki ni shitsurei shimasu",
+     "en": "I am leaving before you.",
+     "v": 0,
+     "note": "You say this when you go home before the others.",
+     "f": "お{先|さき}に{失礼|しつれい}します。",
+     "g": [
+      [
+       "失礼",
+       "excuse me, goodbye"
+      ],
+      [
+       "お先に",
+       "before you"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    129.1,
+    131.68
+   ]
+  }
+ ],
+ "words": [
+  [
+   "朝会",
+   "あさかい",
+   "the short morning meeting"
+  ],
+  [
+   "修正",
+   "しゅうせい",
+   "a fix"
+  ],
+  [
+   "実装",
+   "じっそう",
+   "building it in code"
+  ],
+  [
+   "検証環境",
+   "けんしょうかんきょう",
+   "the test environment"
+  ],
+  [
+   "権限",
+   "けんげん",
+   "access rights"
+  ],
+  [
+   "申請",
+   "しんせい",
+   "an official request"
+  ],
+  [
+   "進捗",
+   "しんちょく",
+   "progress"
+  ]
+ ]
+}

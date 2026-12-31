@@ -1,0 +1,1040 @@
+{
+ "id": "testing",
+ "title": "Save the testing meeting",
+ "job": "Testing meeting",
+ "role": "You are Priya, test engineer",
+ "brief": "Your lead Kumar explains the testing plan to the client, Yamamoto. She speaks fast English. He can’t follow, and he has many questions about bugs, tickets and the release. You understand both of them, so jump in.",
+ "buzz": [
+  0.5,
+  1.46
+ ],
+ "people": [
+  {
+   "w": "R",
+   "name": "Kumar",
+   "job": "Your lead"
+  },
+  {
+   "w": "Y",
+   "name": "Yamamoto",
+   "job": "Client"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "お疲れさまです。今日は、テストの件ですよね。よろしくお願いします。",
+     "en": "Hello. Today is about the testing, right? Thank you for your time.",
+     "s": 2.36,
+     "e": 6.51,
+     "f": "お{疲|つか}れさまです。{今日|きょう}は、テストの{件|けん}ですよね。よろしくお{願|ねが}いします。"
+    },
+    {
+     "w": "R",
+     "ja": "Hi Yamamoto-san! So, we automated the whole regression suite, and it runs on every build now.",
+     "en": "",
+     "s": 6.96,
+     "e": 12.75,
+     "f": "Hi Yamamoto-san! So, we automated the whole regression suite, and it runs on every build now."
+    },
+    {
+     "w": "Y",
+     "ja": "えーっと、すみません。英語が、ちょっと、速くて。",
+     "en": "Um, sorry. The English is a little fast for me.",
+     "s": 13.2,
+     "e": 16.1,
+     "f": "えーっと、すみません。{英語|えいご}が、ちょっと、{速|はや}くて。"
+    }
+   ],
+   "ask": "Yamamoto could not follow Kumar. Jump in.",
+   "opts": [
+    {
+     "ja": "私から、日本語でご説明しますね。",
+     "ro": "Watashi kara, nihongo de gosetsumei shimasu ne",
+     "en": "Let me explain it in Japanese.",
+     "v": 2,
+     "note": "You offer help and nobody loses face. 私から means “I will take this one”.",
+     "s": 17.45,
+     "e": 20.62,
+     "f": "{私|わたし}から、{日本語|にほんご}でご{説明|せつめい}しますね。",
+     "g": []
+    },
+    {
+     "ja": "日本語で、説明しますね。",
+     "ro": "Nihongo de, setsumei shimasu ne",
+     "en": "I will explain in Japanese.",
+     "v": 1,
+     "note": "Kind and clear. With a client, make it ご説明します.",
+     "s": 21.52,
+     "e": 23.4,
+     "f": "{日本語|にほんご}で、{説明|せつめい}しますね。",
+     "g": []
+    },
+    {
+     "ja": "英語、分かりませんか。",
+     "ro": "Eigo, wakarimasen ka",
+     "en": "Don’t you understand English?",
+     "v": 0,
+     "note": "This embarrasses the client in front of everyone.",
+     "f": "{英語|えいご}、{分|わ}かりませんか。",
+     "g": []
+    },
+    {
+     "ja": "もう一度、英語でお願いします。",
+     "ro": "Mou ichido, eigo de onegai shimasu",
+     "en": "Once more in English, please.",
+     "v": 0,
+     "note": "The English was the problem. Hearing it again will not help him.",
+     "f": "もう{一度|いちど}、{英語|えいご}でお{願|ねが}いします。",
+     "g": []
+    }
+   ],
+   "tip": [
+    24.3,
+    28.88
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "あ、助かります。お願いします。",
+     "en": "Ah, that helps. Yes, please.",
+     "s": 29.78,
+     "e": 31.37,
+     "f": "あ、{助|たす}かります。お{願|ねが}いします。"
+    }
+   ],
+   "ask": "Tell him what Kumar said: the regression tests are automated, and they run on every build.",
+   "opts": [
+    {
+     "ja": "回帰テストを自動化しました。ビルドのたびに実行されます。",
+     "ro": "Kaiki tesuto wo jidouka shimashita. Birudo no tabi ni jikkou saremasu",
+     "en": "We automated the regression tests. They run on every build.",
+     "v": 2,
+     "note": "Two short sentences, just like Kumar: what you did, then when it runs. For tests, say 実行されます. 動きます is for machines and apps.",
+     "s": 32.72,
+     "e": 37.87,
+     "f": "{回帰|かいき}テストを{自動|じどう}{化|か}しました。ビルドのたびに{実行|じっこう}されます。",
+     "g": []
+    },
+    {
+     "ja": "テストを、自動化しました。",
+     "ro": "Tesuto wo, jidouka shimashita",
+     "en": "We automated the tests.",
+     "v": 1,
+     "note": "Right and short. Kumar also said when they run, so tell him that too.",
+     "s": 38.77,
+     "e": 40.38,
+     "f": "テストを、{自動|じどう}{化|か}しました。",
+     "g": []
+    },
+    {
+     "ja": "リグレッションスイートを、オートメーションしました。",
+     "ro": "Riguresshon suiito wo, ootomeeshon shimashita",
+     "en": "We “automation-ed” the regression suite.",
+     "v": 0,
+     "note": "This is Kumar’s English written in katakana. He is as lost as before.",
+     "f": "リグレッションスイートを、オートメーションしました。",
+     "g": []
+    },
+    {
+     "ja": "もう、テストはしません。",
+     "ro": "Mou, tesuto wa shimasen",
+     "en": "We will not test any more.",
+     "v": 0,
+     "note": "He would panic! The tests still run. Only the way they run is new.",
+     "f": "もう、テストはしません。",
+     "g": []
+    }
+   ],
+   "tip": [
+    41.28,
+    47.15
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "ああ、なるほど。じゃあ、手動のテストは、もう、やらないんですか。",
+     "en": "Ah, I see. So you will not test by hand any more?",
+     "s": 48.05,
+     "e": 51.88,
+     "f": "ああ、なるほど。じゃあ、{手動|しゅどう}のテストは、もう、やらないんですか。"
+    },
+    {
+     "w": "R",
+     "ja": "Is he worried about manual testing? Tell him we still check new screens by hand.",
+     "en": "",
+     "s": 52.33,
+     "e": 57.05,
+     "f": "Is he worried about manual testing? Tell him we still check new screens by hand."
+    }
+   ],
+   "ask": "He is worried that nobody will test by hand.",
+   "opts": [
+    {
+     "ja": "いえ、新しい画面は、今も手動で確認しています。",
+     "ro": "Ie, atarashii gamen wa, ima mo shudou de kakunin shite imasu",
+     "en": "No, we still check new screens by hand.",
+     "v": 2,
+     "note": "いえ answers his worry first. Then 今も and しています, because you still do it now.",
+     "s": 58.4,
+     "e": 63.17,
+     "f": "いえ、{新|あたら}しい{画面|がめん}は、{今|いま}も{手動|しゅどう}で{確認|かくにん}しています。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ]
+     ]
+    },
+    {
+     "ja": "いえ、手動でも、やっています。",
+     "ro": "Ie, shudou demo, yatte imasu",
+     "en": "No, we do it by hand too.",
+     "v": 1,
+     "note": "Good. Say which part, the new screens, and he can relax.",
+     "s": 64.07,
+     "e": 65.92,
+     "f": "いえ、{手動|しゅどう}でも、やっています。",
+     "g": []
+    },
+    {
+     "ja": "はい、全部、自動です。",
+     "ro": "Hai, zenbu, jidou desu",
+     "en": "Yes, everything is automatic.",
+     "v": 0,
+     "note": "That is not what Kumar said. New screens are still checked by hand.",
+     "f": "はい、{全部|ぜんぶ}、{自動|じどう}です。",
+     "g": []
+    },
+    {
+     "ja": "手動は、大変ですから。",
+     "ro": "Shudou wa, taihen desu kara",
+     "en": "Because doing it by hand is hard work.",
+     "v": 0,
+     "note": "It sounds as if you stopped because you did not feel like it.",
+     "f": "{手動|しゅどう}は、{大変|たいへん}ですから。",
+     "g": [
+      [
+       "大変",
+       "hard, tough"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    66.82,
+    72.32
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "安心しました。あと、テストのエビデンスは、もらえますか。",
+     "en": "That is a relief. Also, can we get the evidence for the tests?",
+     "s": 73.22,
+     "e": 76.64,
+     "f": "{安心|あんしん}しました。あと、テストのエビデンスは、もらえますか。"
+    },
+    {
+     "w": "R",
+     "ja": "Evidence? Wait, did something bad happen?",
+     "en": "",
+     "s": 77.09,
+     "e": 79.33,
+     "f": "Evidence? Wait, did something bad happen?"
+    }
+   ],
+   "ask": "Kumar is surprised, but you know this word. He wants proof of each test, like screenshots.",
+   "opts": [
+    {
+     "ja": "はい、スクリーンショットと、テスト結果をお送りします。",
+     "ro": "Hai, sukuriinshotto to, tesuto kekka wo ookuri shimasu",
+     "en": "Yes, we will send you screenshots and the test results.",
+     "v": 2,
+     "note": "In Japanese IT, エビデンス is just proof that a test was done. You say what he will get.",
+     "s": 80.68,
+     "e": 83.94,
+     "f": "はい、スクリーンショットと、テスト{結果|けっか}をお{送|おく}りします。",
+     "g": []
+    },
+    {
+     "ja": "はい、お送りします。",
+     "ro": "Hai, ookuri shimasu",
+     "en": "Yes, we will send it.",
+     "v": 1,
+     "note": "Correct. Say what you will send and nobody is surprised later.",
+     "s": 84.84,
+     "e": 86.05,
+     "f": "はい、お{送|おく}りします。",
+     "g": []
+    },
+    {
+     "ja": "何か、問題がありましたか。",
+     "ro": "Nanika, mondai ga arimashita ka",
+     "en": "Was there a problem?",
+     "v": 0,
+     "note": "That is Kumar’s mistake too. Nothing is wrong. He asks for this in every project.",
+     "f": "{何|なに}か、{問題|もんだい}がありましたか。",
+     "g": []
+    },
+    {
+     "ja": "エビデンスは、ありません。",
+     "ro": "Ebidensu wa, arimasen",
+     "en": "There is no evidence.",
+     "v": 0,
+     "note": "To him this means you never ran the tests.",
+     "f": "エビデンスは、ありません。",
+     "g": []
+    }
+   ],
+   "tip": [
+    86.95,
+    91.39
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "R",
+     "ja": "Oh, just screenshots! Sure, no problem.",
+     "en": "",
+     "s": 92.29,
+     "e": 94.78,
+     "f": "Oh, just screenshots! Sure, no problem."
+    },
+    {
+     "w": "Y",
+     "ja": "ありがとうございます。ちなみに、今回、バグは、何件ぐらい、ありましたか。",
+     "en": "Thank you. By the way, how many bugs were there this time?",
+     "s": 95.23,
+     "e": 100.35,
+     "f": "ありがとうございます。ちなみに、{今回|こんかい}、バグは、{何件|なんけん}ぐらい、ありましたか。"
+    },
+    {
+     "w": "R",
+     "ja": "We raised forty-two tickets. Thirty-eight are fixed and closed. Four are still open.",
+     "en": "",
+     "s": 100.8,
+     "e": 106.17,
+     "f": "We raised forty-two tickets. Thirty-eight are fixed and closed. Four are still open."
+    }
+   ],
+   "ask": "Give him the numbers: 42 tickets, 38 fixed, 4 still open.",
+   "opts": [
+    {
+     "ja": "全部で42件ありました。38件は修正済みで、残りは4件です。",
+     "ro": "Zenbu de yonjuuni-ken arimashita. Sanjuuhakken wa shuusei-zumi de, nokori wa yon-ken desu",
+     "en": "There were 42 in total. 38 are fixed, and 4 are left.",
+     "v": 2,
+     "note": "Total, fixed, left. Every client wants the numbers in this order.",
+     "s": 107.52,
+     "e": 114.92,
+     "f": "{全部|ぜんぶ}で42{件|けん}ありました。38{件|けん}は{修正済|しゅうせいず}みで、{残|のこ}りは4{件|けん}です。",
+     "g": []
+    },
+    {
+     "ja": "42件、ありました。",
+     "ro": "Yonjuuni-ken, arimashita",
+     "en": "There were 42.",
+     "v": 1,
+     "note": "True, but 42 bugs sounds scary. Tell him 38 are already fixed.",
+     "s": 115.82,
+     "e": 117.33,
+     "f": "42{件|けん}、ありました。",
+     "g": []
+    },
+    {
+     "ja": "4件だけです。",
+     "ro": "Yon-ken dake desu",
+     "en": "Only 4.",
+     "v": 0,
+     "note": "That is what is left, not what you found. He will see 42 in the list later and stop trusting you.",
+     "f": "4{件|けん}だけです。",
+     "g": []
+    },
+    {
+     "ja": "たくさん、ありました。",
+     "ro": "Takusan, arimashita",
+     "en": "There were a lot.",
+     "v": 0,
+     "note": "No number, and it frightens him. Kumar gave you exact numbers.",
+     "f": "たくさん、ありました。",
+     "g": []
+    }
+   ],
+   "tip": [
+    118.23,
+    125.81
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "4件、残ってるんですね。それは、重大なバグですか。",
+     "en": "So 4 are left. Are they serious bugs?",
+     "s": 126.71,
+     "e": 130.31,
+     "f": "4{件|けん}、{残|のこ}ってるんですね。それは、{重大|じゅうだい}なバグですか。"
+    },
+    {
+     "w": "R",
+     "ja": "No, they are all minor. For example, a button is slightly out of place on phones.",
+     "en": "",
+     "s": 130.76,
+     "e": 135.33,
+     "f": "No, they are all minor. For example, a button is slightly out of place on phones."
+    }
+   ],
+   "ask": "He is worried about the 4 open bugs.",
+   "opts": [
+    {
+     "ja": "いえ、どれも軽微なバグです。たとえば、スマホで、ボタンが少しずれています。",
+     "ro": "Ie, dore mo keibi na bagu desu. Tatoeba, sumaho de, botan ga sukoshi zurete imasu",
+     "en": "No, they are all minor. For example, on phones, a button is slightly out of place.",
+     "v": 2,
+     "note": "軽微 is the office word for minor. And say ずれています, not ずれます: the button is out of place right now.",
+     "s": 136.68,
+     "e": 143.21,
+     "f": "いえ、どれも{軽微|けいび}なバグです。たとえば、スマホで、ボタンが{少|すこ}しずれています。",
+     "g": []
+    },
+    {
+     "ja": "いえ、小さいバグだけです。",
+     "ro": "Ie, chiisai bagu dake desu",
+     "en": "No, only small bugs.",
+     "v": 1,
+     "note": "Good and easy. Give one example, and he can see how small.",
+     "s": 144.11,
+     "e": 145.8,
+     "f": "いえ、{小|ちい}さいバグだけです。",
+     "g": []
+    },
+    {
+     "ja": "はい、重大です。",
+     "ro": "Hai, juudai desu",
+     "en": "Yes, they are serious.",
+     "v": 0,
+     "note": "Kumar said minor. He might stop the whole release.",
+     "f": "はい、{重大|じゅうだい}です。",
+     "g": []
+    },
+    {
+     "ja": "気にしないでください。",
+     "ro": "Ki ni shinaide kudasai",
+     "en": "Don’t worry about it.",
+     "v": 0,
+     "note": "He is paying for this. Never tell a client not to care about a bug.",
+     "f": "{気|き}にしないでください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    146.7,
+    153.69
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "なるほど。それは、リリースまでに、直りますか。",
+     "en": "I see. Will they be fixed before the release?",
+     "s": 154.59,
+     "e": 157.13,
+     "f": "なるほど。それは、リリースまでに、{直|なお}りますか。"
+    },
+    {
+     "w": "R",
+     "ja": "Three of them this week. The last one will move to the next release.",
+     "en": "",
+     "s": 157.58,
+     "e": 161.16,
+     "f": "Three of them this week. The last one will move to the next release."
+    }
+   ],
+   "ask": "Tell him what gets fixed this week, and what does not.",
+   "opts": [
+    {
+     "ja": "3件は、今週中に直します。残りの1件は、次のリリースで対応します。",
+     "ro": "San-ken wa, konshuu-chuu ni naoshimasu. Nokori no ikken wa, tsugi no ririisu de taiou shimasu",
+     "en": "We will fix 3 this week. We will handle the last one in the next release.",
+     "v": 2,
+     "note": "You are open about the one that will be late. That builds trust.",
+     "s": 162.51,
+     "e": 169.91,
+     "f": "3{件|けん}は、{今週中|こんしゅうちゅう}に{直|なお}します。{残|のこ}りの1{件|けん}は、{次|つぎ}のリリースで{対応|たいおう}します。",
+     "g": []
+    },
+    {
+     "ja": "ほとんどは、今週中に直します。",
+     "ro": "Hotondo wa, konshuu-chuu ni naoshimasu",
+     "en": "We will fix most of them this week.",
+     "v": 1,
+     "note": "True. But he will ask about the rest, so tell him now.",
+     "s": 170.81,
+     "e": 173.3,
+     "f": "ほとんどは、{今週中|こんしゅうちゅう}に{直|なお}します。",
+     "g": []
+    },
+    {
+     "ja": "全部、今週中に直します。",
+     "ro": "Zenbu, konshuu-chuu ni naoshimasu",
+     "en": "We will fix all of them this week.",
+     "v": 0,
+     "note": "It sounds great, but it is not true. One moves to the next release.",
+     "f": "{全部|ぜんぶ}、{今週中|こんしゅうちゅう}に{直|なお}します。",
+     "g": []
+    },
+    {
+     "ja": "リリースの後で、考えます。",
+     "ro": "Ririisu no ato de, kangaemasu",
+     "en": "We will think about it after the release.",
+     "v": 0,
+     "note": "He hears that you have no plan.",
+     "f": "リリースの{後|あと}で、{考|かんが}えます。",
+     "g": []
+    }
+   ],
+   "tip": [
+    174.2,
+    182.02
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "分かりました。あと、前に、デグレがありましたよね。直したはずのバグが、また出て。今回は、大丈夫ですか。",
+     "en": "Understood. Also, last time something broke again, right? A bug that should have been fixed came back. Is it okay this time?",
+     "s": 182.92,
+     "e": 190.96,
+     "f": "{分|わ}かりました。あと、{前|まえ}に、デグレがありましたよね。{直|なお}したはずのバグが、また{出|で}て。{今回|こんかい}は、{大丈夫|だいじょうぶ}ですか。"
+    },
+    {
+     "w": "R",
+     "ja": "That is exactly why we do regression testing. We ran three hundred tests, and they all passed.",
+     "en": "",
+     "s": 191.41,
+     "e": 196.77,
+     "f": "That is exactly why we do regression testing. We ran three hundred tests, and they all passed."
+    }
+   ],
+   "ask": "Old bugs came back last time. Show him it is different now.",
+   "opts": [
+    {
+     "ja": "はい。回帰テストを300件実施しました。すべて合格しています。",
+     "ro": "Hai. Kaiki tesuto wo sanbyakken jisshi shimashita. Subete goukaku shite imasu",
+     "en": "Yes. We ran 300 regression tests, and they have all passed.",
+     "v": 2,
+     "note": "The number is what calms him down. 合格しています tells him how things stand now: nothing is broken.",
+     "s": 198.12,
+     "e": 203.62,
+     "f": "はい。{回帰|かいき}テストを300{件|けん}{実施|じっし}しました。すべて{合格|ごうかく}しています。",
+     "g": []
+    },
+    {
+     "ja": "はい、今回は大丈夫です。",
+     "ro": "Hai, konkai wa daijoubu desu",
+     "en": "Yes, it is okay this time.",
+     "v": 1,
+     "note": "Kind, but he heard that last time too. Give him the 300 tests as proof.",
+     "s": 204.52,
+     "e": 206.37,
+     "f": "はい、{今回|こんかい}は{大丈夫|だいじょうぶ}です。",
+     "g": []
+    },
+    {
+     "ja": "また出たら、すみません。",
+     "ro": "Mata detara, sumimasen",
+     "en": "Sorry if it comes back.",
+     "v": 0,
+     "note": "You say sorry before anything has happened. Now he is more worried.",
+     "f": "また{出|で}たら、すみません。",
+     "g": []
+    },
+    {
+     "ja": "前のことは、分かりません。",
+     "ro": "Mae no koto wa, wakarimasen",
+     "en": "I don’t know about last time.",
+     "v": 0,
+     "note": "He still remembers it well. It sounds as if you do not care.",
+     "f": "{前|まえ}のことは、{分|わ}かりません。",
+     "g": []
+    }
+   ],
+   "tip": [
+    207.27,
+    213.65
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "それは、安心ですね。あと、現場の人は、画面の表示が遅いと、すごく困るんです。そこも、テストしましたか。",
+     "en": "That is good to hear. Also, a slow screen is a big problem for the people who use it every day. Did you test that too?",
+     "s": 214.55,
+     "e": 223.31,
+     "f": "それは、{安心|あんしん}ですね。あと、{現場|げんば}の{人|ひと}は、{画面|がめん}の{表示|ひょうじ}が{遅|おそ}いと、すごく{困|こま}るんです。そこも、テストしましたか。"
+    },
+    {
+     "w": "R",
+     "ja": "Yes. With two hundred users at the same time, every page opened in under two seconds.",
+     "en": "",
+     "s": 223.76,
+     "e": 228.74,
+     "f": "Yes. With two hundred users at the same time, every page opened in under two seconds."
+    }
+   ],
+   "ask": "He asks about speed. Listen to Kumar’s numbers: 200 users, 2 seconds.",
+   "opts": [
+    {
+     "ja": "はい。200人が同時に使っても、すべての画面が2秒以内に表示されました。",
+     "ro": "Hai. Nihyaku-nin ga douji ni tsukatte mo, subete no gamen ga ni-byou inai ni hyouji saremashita",
+     "en": "Yes. Even with 200 people using it at once, every screen opened within 2 seconds.",
+     "v": 2,
+     "note": "A screen 表示されます. And it is 表示されました, because you are reporting what happened in the test.",
+     "s": 230.09,
+     "e": 237.63,
+     "f": "はい。200{人|にん}が{同時|どうじ}に{使|つか}っても、すべての{画面|がめん}が2{秒|びょう}{以内|いない}に{表示|ひょうじ}されました。",
+     "g": []
+    },
+    {
+     "ja": "はい、2秒以内に表示されました。",
+     "ro": "Hai, ni-byou inai ni hyouji saremashita",
+     "en": "Yes, it opened within 2 seconds.",
+     "v": 1,
+     "note": "Good. Add the 200 people, because his worry is a busy day.",
+     "s": 238.53,
+     "e": 241.04,
+     "f": "はい、2{秒|びょう}{以内|いない}に{表示|ひょうじ}されました。",
+     "g": []
+    },
+    {
+     "ja": "はい、200秒で表示されました。",
+     "ro": "Hai, nihyaku-byou de hyouji saremashita",
+     "en": "Yes, it opened in 200 seconds.",
+     "v": 0,
+     "note": "You mixed up the numbers. That is more than three minutes for one page!",
+     "f": "はい、200{秒|びょう}で{表示|ひょうじ}されました。",
+     "g": []
+    },
+    {
+     "ja": "遅いのは、ネットのせいです。",
+     "ro": "Osoi no wa, netto no sei desu",
+     "en": "If it is slow, it is because of the internet.",
+     "v": 0,
+     "note": "You blame something else before you even answer him.",
+     "f": "{遅|おそ}いのは、ネットのせいです。",
+     "g": []
+    }
+   ],
+   "tip": [
+    241.94,
+    249.58
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "R",
+     "ja": "Great. Next, his team should do the acceptance test in the test environment, by Friday next week.",
+     "en": "",
+     "s": 250.48,
+     "e": 256.31,
+     "f": "Great. Next, his team should do the acceptance test in the test environment, by Friday next week."
+    },
+    {
+     "w": "Y",
+     "ja": "すみません、うちは、何をすればいいですか。",
+     "en": "Sorry, what should we do on our side?",
+     "s": 256.76,
+     "e": 259.16,
+     "f": "すみません、うちは、{何|なに}をすればいいですか。"
+    }
+   ],
+   "ask": "Tell him what Kumar wants his team to do, and by when.",
+   "opts": [
+    {
+     "ja": "来週の金曜日までに、検証環境で、受け入れテストをお願いできますか。",
+     "ro": "Raishuu no kin’youbi made ni, kenshou kankyou de, ukeire tesuto wo onegai dekimasu ka",
+     "en": "Could you do the acceptance test in the test environment by Friday next week?",
+     "v": 2,
+     "note": "By when, where, what. And お願いできますか, because he is the client.",
+     "s": 260.51,
+     "e": 266.97,
+     "f": "{来週|らいしゅう}の{金曜日|きんようび}までに、{検証環境|けんしょうかんきょう}で、{受|う}け{入|い}れテストをお{願|ねが}いできますか。",
+     "g": [
+      [
+       "検証環境",
+       "test environment"
+      ]
+     ]
+    },
+    {
+     "ja": "来週の金曜日までに、テストしてください。",
+     "ro": "Raishuu no kin’youbi made ni, tesuto shite kudasai",
+     "en": "Please test by Friday next week.",
+     "v": 1,
+     "note": "The date is right. してください is an instruction, so it is a bit strong for a client.",
+     "s": 267.87,
+     "e": 271.21,
+     "f": "{来週|らいしゅう}の{金曜日|きんようび}までに、テストしてください。",
+     "g": []
+    },
+    {
+     "ja": "今週の金曜日までに、お願いします。",
+     "ro": "Konshuu no kin’youbi made ni, onegai shimasu",
+     "en": "By Friday this week, please.",
+     "v": 0,
+     "note": "Kumar said next week. You just took a week away from him.",
+     "f": "{今週|こんしゅう}の{金曜日|きんようび}までに、お{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "特に、何もしなくていいです。",
+     "ro": "Toku ni, nani mo shinakute ii desu",
+     "en": "You don’t have to do anything.",
+     "v": 0,
+     "note": "Then nobody does the acceptance test, and the release is late.",
+     "f": "{特|とく}に、{何|なに}もしなくていいです。",
+     "g": []
+    }
+   ],
+   "tip": [
+    272.11,
+    278.86
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "来週の金曜ですね。テストする人は、普通の社員でも、いいですか。ITには、あまり詳しくないんですけど。",
+     "en": "Friday next week. Can ordinary staff do the testing? They don’t know much about IT.",
+     "s": 279.76,
+     "e": 287.36,
+     "f": "{来週|らいしゅう}の{金曜|きんよう}ですね。テストする{人|ひと}は、{普通|ふつう}の{社員|しゃいん}でも、いいですか。ITには、あまり{詳|くわ}しくないんですけど。"
+    },
+    {
+     "w": "R",
+     "ja": "Yes, please! And we will send them a simple guide.",
+     "en": "",
+     "s": 287.81,
+     "e": 290.8,
+     "f": "Yes, please! And we will send them a simple guide."
+    }
+   ],
+   "ask": "He wants ordinary staff to do the testing.",
+   "opts": [
+    {
+     "ja": "はい、ぜひお願いします。簡単な手順書を、お送りします。",
+     "ro": "Hai, zehi onegai shimasu. Kantan na tejunsho wo, ookuri shimasu",
+     "en": "Yes, please do. We will send you a simple step-by-step guide.",
+     "v": 2,
+     "note": "ぜひ welcomes them, and the guide takes away the worry.",
+     "s": 292.15,
+     "e": 297.37,
+     "f": "はい、ぜひお{願|ねが}いします。{簡単|かんたん}な{手順書|てじゅんしょ}を、お{送|おく}りします。",
+     "g": []
+    },
+    {
+     "ja": "はい、大丈夫です。",
+     "ro": "Hai, daijoubu desu",
+     "en": "Yes, that is fine.",
+     "v": 1,
+     "note": "Correct. Tell him about the guide too, so his staff are not afraid to start.",
+     "s": 298.27,
+     "e": 299.54,
+     "f": "はい、{大丈夫|だいじょうぶ}です。",
+     "g": []
+    },
+    {
+     "ja": "いえ、ITの人だけでお願いします。",
+     "ro": "Ie, ai-tii no hito dake de onegai shimasu",
+     "en": "No, only IT people, please.",
+     "v": 0,
+     "note": "The opposite of what Kumar said. Real users find what we miss.",
+     "f": "いえ、ITの{人|ひと}だけでお{願|ねが}いします。",
+     "g": []
+    },
+    {
+     "ja": "普通の社員には、難しいです。",
+     "ro": "Futsuu no shain ni wa, muzukashii desu",
+     "en": "It is too hard for ordinary staff.",
+     "v": 0,
+     "note": "You insult his staff, and your system. They will use it every day.",
+     "f": "{普通|ふつう}の{社員|しゃいん}には、{難|むずか}しいです。",
+     "g": []
+    }
+   ],
+   "tip": [
+    300.44,
+    306.5
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "助かります。もし、バグを見つけたら、どうすればいいですか。",
+     "en": "That helps. If we find a bug, what should we do?",
+     "s": 307.4,
+     "e": 310.68,
+     "f": "{助|たす}かります。もし、バグを{見|み}つけたら、どうすればいいですか。"
+    }
+   ],
+   "ask": "He asks what to do when he finds a bug.",
+   "opts": [
+    {
+     "ja": "スクリーンショットと再現手順を、送っていただけますか。",
+     "ro": "Sukuriinshotto to saigen tejun wo, okutte itadakemasu ka",
+     "en": "Could you send us a screenshot and the steps to repeat it?",
+     "v": 2,
+     "note": "With the steps, you can see the same bug yourself. That is half of the fix.",
+     "s": 312.03,
+     "e": 315.66,
+     "f": "スクリーンショットと{再現|さいげん}{手順|てじゅん}を、{送|おく}っていただけますか。",
+     "g": []
+    },
+    {
+     "ja": "私に、ご連絡ください。",
+     "ro": "Watashi ni, gorenraku kudasai",
+     "en": "Please contact me.",
+     "v": 1,
+     "note": "Helpful. Ask for a screenshot and the steps too, or you will have to ask again later.",
+     "s": 316.56,
+     "e": 318.32,
+     "f": "{私|わたし}に、ご{連絡|れんらく}ください。",
+     "g": [
+      [
+       "連絡",
+       "contact"
+      ]
+     ]
+    },
+    {
+     "ja": "バグは、ないと思います。",
+     "ro": "Bagu wa, nai to omoimasu",
+     "en": "I don’t think there are any bugs.",
+     "v": 0,
+     "note": "Never promise this. Finding bugs is why he is testing.",
+     "f": "バグは、ないと{思|おも}います。",
+     "g": []
+    },
+    {
+     "ja": "そちらで、直してください。",
+     "ro": "Sochira de, naoshite kudasai",
+     "en": "Please fix it on your side.",
+     "v": 0,
+     "note": "He is the client. Fixing bugs is your job.",
+     "f": "そちらで、{直|なお}してください。",
+     "g": []
+    }
+   ],
+   "tip": [
+    319.22,
+    324.19
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "はい、そうします。もし、仕事が止まるようなバグが出たら、どうなりますか。",
+     "en": "Yes, we will. And what if a bug stops our work?",
+     "s": 325.09,
+     "e": 329.66,
+     "f": "はい、そうします。もし、{仕事|しごと}が{止|と}まるようなバグが{出|で}たら、どうなりますか。"
+    },
+    {
+     "w": "R",
+     "ja": "Then we start right away, and fix it the same day.",
+     "en": "",
+     "s": 330.11,
+     "e": 332.62,
+     "f": "Then we start right away, and fix it the same day."
+    }
+   ],
+   "ask": "He asks what happens when a bug stops their work.",
+   "opts": [
+    {
+     "ja": "すぐに対応して、その日のうちに直します。",
+     "ro": "Sugu ni taiou shite, sono hi no uchi ni naoshimasu",
+     "en": "We will start right away, and fix it the same day.",
+     "v": 2,
+     "note": "When you start, and when it is fixed. This is what he needed to hear.",
+     "s": 333.97,
+     "e": 337.53,
+     "f": "すぐに{対応|たいおう}して、その{日|ひ}のうちに{直|なお}します。",
+     "g": []
+    },
+    {
+     "ja": "すぐに、対応します。",
+     "ro": "Sugu ni, taiou shimasu",
+     "en": "We will handle it right away.",
+     "v": 1,
+     "note": "Good. Add その日のうちに, and he knows when it will be over.",
+     "s": 338.43,
+     "e": 339.85,
+     "f": "すぐに、{対応|たいおう}します。",
+     "g": []
+    },
+    {
+     "ja": "順番に、対応します。",
+     "ro": "Junban ni, taiou shimasu",
+     "en": "We will handle them in order.",
+     "v": 0,
+     "note": "His people can’t work, and you tell him to stand in line.",
+     "f": "{順番|じゅんばん}に、{対応|たいおう}します。",
+     "g": []
+    },
+    {
+     "ja": "それは、ないと思います。",
+     "ro": "Sore wa, nai to omoimasu",
+     "en": "I don’t think that will happen.",
+     "v": 0,
+     "note": "He asks for a plan. Hope is not a plan.",
+     "f": "それは、ないと{思|おも}います。",
+     "g": []
+    }
+   ],
+   "tip": [
+    340.75,
+    345.57
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "Y",
+     "ja": "それなら、安心です。いやあ、プリヤさんがいてくれて、本当に、助かりました。",
+     "en": "Then I feel safe. Wow, I am really glad you were here, Priya-san.",
+     "s": 346.47,
+     "e": 351.48,
+     "f": "それなら、{安心|あんしん}です。いやあ、プリヤさんがいてくれて、{本当|ほんとう}に、{助|たす}かりました。"
+    },
+    {
+     "w": "R",
+     "ja": "Priya, you just saved this meeting!",
+     "en": "",
+     "s": 351.93,
+     "e": 353.57,
+     "f": "Priya, you just saved this meeting!"
+    }
+   ],
+   "ask": "Yamamoto thanks you. You saved the day.",
+   "opts": [
+    {
+     "ja": "とんでもないです。いつでも、ご連絡ください。",
+     "ro": "Tondemonai desu. Itsudemo, gorenraku kudasai",
+     "en": "Not at all. Please contact me any time.",
+     "v": 2,
+     "note": "You stay modest, and he knows he can come to you next time.",
+     "s": 354.92,
+     "e": 358.02,
+     "f": "とんでもないです。いつでも、ご{連絡|れんらく}ください。",
+     "g": [
+      [
+       "連絡",
+       "contact"
+      ]
+     ]
+    },
+    {
+     "ja": "ありがとうございます。",
+     "ro": "Arigatou gozaimasu",
+     "en": "Thank you.",
+     "v": 1,
+     "note": "Always safe. とんでもないです is more modest, and offering help ends it warmly.",
+     "s": 358.92,
+     "e": 360.15,
+     "f": "ありがとうございます。",
+     "g": []
+    },
+    {
+     "ja": "はい、私のおかげです。",
+     "ro": "Hai, watashi no okage desu",
+     "en": "Yes, it is all thanks to me.",
+     "v": 0,
+     "note": "True, but let them say it.",
+     "f": "はい、{私|わたし}のおかげです。",
+     "g": []
+    },
+    {
+     "ja": "いえ、違います。",
+     "ro": "Ie, chigaimasu",
+     "en": "No, that is wrong.",
+     "v": 0,
+     "note": "He is thanking you. This sounds as if you are correcting him.",
+     "f": "いえ、{違|ちが}います。",
+     "g": []
+    }
+   ],
+   "tip": [
+    361.05,
+    365.23
+   ]
+  }
+ ],
+ "words": [
+  [
+   "テスト",
+   "てすと",
+   "a test"
+  ],
+  [
+   "自動",
+   "じどう",
+   "automatic"
+  ],
+  [
+   "手動",
+   "しゅどう",
+   "by hand"
+  ],
+  [
+   "エビデンス",
+   "えびでんす",
+   "proof that a test was done"
+  ],
+  [
+   "受け入れテスト",
+   "うけいれてすと",
+   "acceptance test"
+  ],
+  [
+   "再現手順",
+   "さいげんてじゅん",
+   "steps to repeat a bug"
+  ],
+  [
+   "回帰テスト",
+   "かいきてすと",
+   "regression test"
+  ],
+  [
+   "デグレ",
+   "でぐれ",
+   "something that worked is broken again"
+  ],
+  [
+   "軽微",
+   "けいび",
+   "minor"
+  ],
+  [
+   "対応",
+   "たいおう",
+   "dealing with it"
+  ]
+ ]
+}

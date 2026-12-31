@@ -1,0 +1,497 @@
+{
+ "id": "review",
+ "title": "The client tries your screen",
+ "job": "Weekly meeting",
+ "role": "You are Priya, developer",
+ "brief": "You built a new search screen. The client, Kobayashi, has tried it. Your senior, Sato, is with you.",
+ "buzz": [
+  0.5,
+  1.45
+ ],
+ "people": [
+  {
+   "w": "K",
+   "name": "Kobayashi",
+   "job": "Client"
+  },
+  {
+   "w": "S",
+   "name": "Sato",
+   "job": "Your senior"
+  }
+ ],
+ "steps": [
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "お疲れさまです。検索画面、検証環境で、触ってみました。すごく、いい感じです。",
+     "s": 2.35,
+     "e": 8.39,
+     "en": "Hello. I tried the search screen in the test environment. It feels really good.",
+     "f": "お{疲|つか}れさまです。{検索|けんさく}{画面|がめん}、{検証環境|けんしょうかんきょう}で、{触|さわ}ってみました。すごく、いい{感|かん}じです。"
+    }
+   ],
+   "ask": "She likes your screen.",
+   "opts": [
+    {
+     "ja": "ありがとうございます。",
+     "ro": "Arigatou gozaimasu",
+     "en": "Thank you.",
+     "v": 2,
+     "note": "Simple is best. Take the praise.",
+     "s": 9.74,
+     "e": 10.9,
+     "f": "ありがとうございます。",
+     "g": []
+    },
+    {
+     "ja": "そうですか。",
+     "ro": "Sou desu ka",
+     "en": "Is that so.",
+     "v": 0,
+     "note": "It sounds flat, as if you do not care.",
+     "f": "そうですか。",
+     "g": []
+    },
+    {
+     "ja": "いえいえ、全然だめです。",
+     "ro": "Ie ie, zenzen dame desu",
+     "en": "No, no, it is terrible.",
+     "v": 0,
+     "note": "Too humble. A client may start to worry about the quality.",
+     "f": "いえいえ、{全然|ぜんぜん}だめです。",
+     "g": [
+      [
+       "全然",
+       "not at all"
+      ]
+     ]
+    },
+    {
+     "ja": "よかったです。",
+     "ro": "Yokatta desu",
+     "en": "I am glad.",
+     "v": 1,
+     "note": "Natural, but thank her first.",
+     "s": 11.8,
+     "e": 12.61,
+     "f": "よかったです。",
+     "g": []
+    }
+   ],
+   "tip": [
+    13.51,
+    15.91
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "で、えーっと、一つ、不具合かな、と思うところがありまして。検索ボタンを、続けて押すと、画面が固まるんです。",
+     "s": 16.81,
+     "e": 25.55,
+     "en": "Um, there is one thing I think may be a bug. If I press the search button again and again, the screen freezes.",
+     "f": "で、えーっと、{一|ひと}つ、{不具合|ふぐあい}かな、と{思|おも}うところがありまして。{検索|けんさく}ボタンを、{続|つづ}けて{押|お}すと、{画面|がめん}が{固|かた}まるんです。"
+    }
+   ],
+   "ask": "She found a bug: the screen freezes.",
+   "opts": [
+    {
+     "ja": "申し訳ありません。すぐに確認いたします。",
+     "ro": "Moushiwake arimasen. Sugu ni kakunin itashimasu",
+     "en": "I am very sorry. I will check right away.",
+     "v": 2,
+     "note": "Say sorry once, then say what you will do.",
+     "s": 26.9,
+     "e": 29.94,
+     "f": "{申|もう}し{訳|わけ}ありません。すぐに{確認|かくにん}いたします。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ],
+      [
+       "申し訳",
+       "excuse, apology"
+      ]
+     ]
+    },
+    {
+     "ja": "それは、仕様です。",
+     "ro": "Sore wa, shiyou desu",
+     "en": "That is how it is designed.",
+     "v": 0,
+     "note": "It closes the door before you have even looked.",
+     "f": "それは、{仕様|しよう}です。",
+     "g": [
+      [
+       "仕様",
+       "the spec, the design"
+      ]
+     ]
+    },
+    {
+     "ja": "そうですか。残念ですね。",
+     "ro": "Sou desu ka. Zannen desu ne",
+     "en": "I see. That is a pity.",
+     "v": 0,
+     "note": "It sounds like somebody else’s problem. It is your screen.",
+     "f": "そうですか。{残念|ざんねん}ですね。",
+     "g": [
+      [
+       "残念",
+       "pity"
+      ]
+     ]
+    },
+    {
+     "ja": "すみません。確認します。",
+     "ro": "Sumimasen. Kakunin shimasu",
+     "en": "Sorry. I will check.",
+     "v": 1,
+     "note": "Right idea, a bit light for a bug a client found.",
+     "s": 30.84,
+     "e": 32.49,
+     "f": "すみません。{確認|かくにん}します。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    33.39,
+    37.65
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "お願いします。あと、仕様変更のお願いで。検索条件に、部署名を、追加したいんです。プルダウンで、お願いします。",
+     "s": 38.55,
+     "e": 48.0,
+     "en": "Please do. Also, a request to change the spec. I would like to add the department name to the search conditions, as a dropdown.",
+     "f": "お{願|ねが}いします。あと、{仕様変更|しようへんこう}のお{願|ねが}いで。{検索条件|けんさくじょうけん}に、{部署名|ぶしょめい}を、{追加|ついか}したいんです。プルダウンで、お{願|ねが}いします。"
+    }
+   ],
+   "ask": "She wants something added. Check you heard it right.",
+   "opts": [
+    {
+     "ja": "部署名のプルダウンを追加、ですね。",
+     "ro": "Bushomei no purudaun wo tsuika, desu ne",
+     "en": "Add a department dropdown, right?",
+     "v": 2,
+     "note": "Say the key words back and end with ですね. This one habit stops most mistakes.",
+     "s": 49.35,
+     "e": 51.83,
+     "f": "{部署名|ぶしょめい}のプルダウンを{追加|ついか}、ですね。",
+     "g": [
+      [
+       "追加",
+       "adding"
+      ],
+      [
+       "部署名",
+       "department name"
+      ],
+      [
+       "プルダウン",
+       "dropdown"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、はい、はい。",
+     "ro": "Hai, hai, hai",
+     "en": "Yes, yes, yes.",
+     "v": 0,
+     "note": "It sounds impatient. One はい is enough.",
+     "f": "はい、はい、はい。",
+     "g": []
+    },
+    {
+     "ja": "たぶん、分かりました。",
+     "ro": "Tabun, wakarimashita",
+     "en": "I probably understood.",
+     "v": 0,
+     "note": "Now she does not know if you did. Say the key words back.",
+     "f": "たぶん、{分|わ}かりました。",
+     "g": [
+      [
+       "たぶん",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、承知いたしました。",
+     "ro": "Hai, shouchi itashimashita",
+     "en": "Yes, certainly.",
+     "v": 1,
+     "note": "Polite, but she cannot tell whether you heard it right.",
+     "s": 52.73,
+     "e": 54.09,
+     "f": "はい、{承知|しょうち}いたしました。",
+     "g": [
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    54.99,
+    58.66
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "S",
+     "ja": "じゃあ、プリヤさん、工数、ざっくりでいいので、木曜までに、出してもらえますか。",
+     "s": 59.56,
+     "e": 65.38,
+     "en": "Priya-san, a rough number is fine, but could you give us the amount of work by Thursday?",
+     "f": "じゃあ、プリヤさん、{工数|こうすう}、ざっくりでいいので、{木曜|もくよう}までに、{出|だ}してもらえますか。"
+    }
+   ],
+   "ask": "Your senior wants a rough estimate by Thursday. You can do it.",
+   "opts": [
+    {
+     "ja": "承知いたしました。木曜日までに出します。",
+     "ro": "Shouchi itashimashita. Mokuyoubi made ni dashimasu",
+     "en": "Certainly. I will have it by Thursday.",
+     "v": 2,
+     "note": "Yes, plus the deadline. The client is in the room, so the polite form is right.",
+     "s": 66.73,
+     "e": 69.74,
+     "f": "{承知|しょうち}いたしました。{木曜日|もくようび}までに{出|だ}します。",
+     "g": [
+      [
+       "承知",
+       "understood (polite)"
+      ]
+     ]
+    },
+    {
+     "ja": "了解です。",
+     "ro": "Ryoukai desu",
+     "en": "Got it.",
+     "v": 1,
+     "note": "Fine when it is only you and your senior. In front of a client, use 承知いたしました and say the day.",
+     "s": 70.64,
+     "e": 71.47,
+     "f": "{了解|りょうかい}です。",
+     "g": []
+    },
+    {
+     "ja": "考えておきます。",
+     "ro": "Kangaete okimasu",
+     "en": "I will think about it.",
+     "v": 0,
+     "note": "At work this is often heard as a polite no.",
+     "f": "{考|かんが}えておきます。",
+     "g": [
+      [
+       "考えて",
+       "think about"
+      ]
+     ]
+    },
+    {
+     "ja": "無理です。",
+     "ro": "Muri desu",
+     "en": "Impossible.",
+     "v": 0,
+     "note": "Too hard a no. If Thursday is tight, say which day you can do.",
+     "f": "{無理|むり}です。",
+     "g": [
+      [
+       "無理",
+       "impossible"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    72.37,
+    76.62
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "あと、来週の金曜に、本番反映、できそうですか。",
+     "s": 77.52,
+     "e": 81.51,
+     "en": "Also, do you think it can go into production next Friday?",
+     "f": "あと、{来週|らいしゅう}の{金曜|きんよう}に、{本番反映|ほんばんはんえい}、できそうですか。"
+    }
+   ],
+   "ask": "She asks if it can go live next Friday. You do not know yet.",
+   "opts": [
+    {
+     "ja": "確認して、ご連絡いたします。",
+     "ro": "Kakunin shite, gorenraku itashimasu",
+     "en": "I will check and get back to you.",
+     "v": 2,
+     "note": "You did not promise, and you did not stop at \"I don’t know\".",
+     "s": 82.86,
+     "e": 84.92,
+     "f": "{確認|かくにん}して、ご{連絡|れんらく}いたします。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ],
+      [
+       "連絡",
+       "contact"
+      ]
+     ]
+    },
+    {
+     "ja": "はい、できます。",
+     "ro": "Hai, dekimasu",
+     "en": "Yes, we can.",
+     "v": 0,
+     "note": "You just made a promise you may not be able to keep.",
+     "f": "はい、できます。",
+     "g": []
+    },
+    {
+     "ja": "分かりません。",
+     "ro": "Wakarimasen",
+     "en": "I don’t know.",
+     "v": 0,
+     "note": "True, but it stops there. Say you will check.",
+     "f": "{分|わ}かりません。",
+     "g": []
+    },
+    {
+     "ja": "まだ分かりません。確認します。",
+     "ro": "Mada wakarimasen. Kakunin shimasu",
+     "en": "I don’t know yet. I will check.",
+     "v": 1,
+     "note": "Honest and fine. It sounds more sure if you start with what you will do.",
+     "s": 85.82,
+     "e": 87.95,
+     "f": "まだ{分|わ}かりません。{確認|かくにん}します。",
+     "g": [
+      [
+       "確認",
+       "check"
+      ]
+     ]
+    }
+   ],
+   "tip": [
+    88.85,
+    92.25
+   ]
+  },
+  {
+   "lines": [
+    {
+     "w": "K",
+     "ja": "分かりました。じゃあ、今日は、ありがとうございました。",
+     "s": 93.15,
+     "e": 96.24,
+     "en": "Understood. Thank you for today, then.",
+     "f": "{分|わ}かりました。じゃあ、{今日|きょう}は、ありがとうございました。"
+    }
+   ],
+   "ask": "The meeting is over.",
+   "opts": [
+    {
+     "ja": "ありがとうございました。",
+     "ro": "Arigatou gozaimashita",
+     "en": "Thank you very much.",
+     "v": 2,
+     "note": "Thank her back. Always safe with a client.",
+     "s": 97.59,
+     "e": 98.88,
+     "f": "ありがとうございました。",
+     "g": []
+    },
+    {
+     "ja": "お疲れさまでした。",
+     "ro": "Otsukaresama deshita",
+     "en": "Good work today.",
+     "v": 1,
+     "note": "Very common, most of all inside your own team. With a client, a thank you is the safer choice.",
+     "s": 99.78,
+     "e": 101.01,
+     "f": "お{疲|つか}れさまでした。",
+     "g": []
+    },
+    {
+     "ja": "ご苦労さまでした。",
+     "ro": "Gokurousama deshita",
+     "en": "Well done.",
+     "v": 0,
+     "note": "A boss says this to the people below. Never to a client.",
+     "f": "ご{苦労|くろう}さまでした。",
+     "g": [
+      [
+       "苦労",
+       "hard work (boss to staff)"
+      ]
+     ]
+    },
+    {
+     "ja": "じゃあ、またね。",
+     "ro": "Jaa, mata ne",
+     "en": "See you.",
+     "v": 0,
+     "note": "For friends only.",
+     "f": "じゃあ、またね。",
+     "g": []
+    }
+   ],
+   "tip": [
+    101.91,
+    104.61
+   ]
+  }
+ ],
+ "words": [
+  [
+   "検証環境",
+   "けんしょうかんきょう",
+   "the test environment"
+  ],
+  [
+   "不具合",
+   "ふぐあい",
+   "a bug"
+  ],
+  [
+   "固まる",
+   "かたまる",
+   "to freeze"
+  ],
+  [
+   "仕様変更",
+   "しようへんこう",
+   "a change to the spec"
+  ],
+  [
+   "工数",
+   "こうすう",
+   "the amount of work"
+  ],
+  [
+   "本番反映",
+   "ほんばんはんえい",
+   "putting it into production"
+  ]
+ ]
+}

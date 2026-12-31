@@ -1,0 +1,5 @@
+sherpa-onnx==2.0.4
+faster-whisper==1.2.1
+pyopenjtalk-plus==0.4.1.post11
+scipy
+numpy
